@@ -1,0 +1,82 @@
+[
+{
+  "id": "garcoa-dezember-2026",
+  "title": "Schoggitiger – Das Abonnement",
+  "titleEn": "Chocolate Tiger – The Subscription",
+  "source": "Letter from Garçoa Chocolate (chocolate subscription)",
+  "date": "Dezember 2026",
+  "added": "2026-12-20",
+  "level": "B1–B2",
+  "kind": "Letter",
+  "summary": "A friendly Christmas letter from a Swiss bean-to-bar chocolate maker, introducing this month's bar: an organic 70% dark chocolate from Uganda.",
+  "notes": [
+    { "t": "Swiss Standard German: no ß", "d": "Switzerland never uses ß. You'll see geniessen, Süsse, Grüsse, weissen, Fuss – in Germany: genießen, Süße, Grüße, weißen, Fuß." },
+    { "t": "Schoggi = Schokolade", "d": "Schoggi is the Swiss German word for chocolate. Schoggitiger (chocolate tiger) is a playful name for the subscribers; Schoggimanufaktur and Schoggizeit are made-up compounds in the same spirit." },
+    { "t": "Gender-inclusive forms", "d": "Bäuer:innen uses a colon to include both Bauern and Bäuerinnen. Klassikerin is feminine because it refers to die Schokolade – a cheeky touch, usually you'd say der Klassiker." },
+    { "t": "Verbs with be-", "d": "bemalen, bekleben, beschriften: the prefix be- turns an activity (malen, kleben, schreiben) into something you do to an object, which becomes the accusative: Du kannst sie bemalen – you can paint it." }
+  ],
+  "paras": [
+    { "k": "meta", "de": "Dezember 2026", "en": "December 2026", "hl": [] },
+    { "k": "p", "de": "Lieber Schoggitiger,", "en": "Dear Chocolate Tiger,", "hl": [] },
+    {
+      "k": "p",
+      "de": "Bei uns in der Schoggimanufaktur [[läuft alles und alle auf Hochtouren]]. Weihnachtszeit ist Schoggizeit und wir sind im absoluten [[Weihnachtsstrudel]], darum hoffen wir, dass du [[etwas Ruhe findest]], um unsere Klassikerin zu geniessen:",
+      "en": "Here at the chocolate workshop, [[everything and everyone is running at full speed]]. Christmas time is chocolate time and we are in an absolute [[Christmas whirl]], so we hope that you [[find a little peace and quiet]] to enjoy our classic:",
+      "hl": [
+        { "p": "auf Hochtouren laufen", "m": "to run at full speed, to be flat out", "n": "From engines running at high revs (Touren). Very common for busy times: Die Vorbereitungen laufen auf Hochtouren." },
+        { "p": "der Strudel", "m": "whirlpool, vortex – and the pastry", "n": "Wordplay: im Strudel sein = caught in a whirl of activity, and Strudel is also a baked dessert. Weihnachtsstrudel works both ways." },
+        { "p": "Ruhe finden", "m": "to find (some) peace and quiet", "n": "etwas here means 'a little', not 'something'. Compare: etwas Zeit, etwas Geduld." }
+      ]
+    },
+    { "k": "h", "de": "Garçoa Bundibugyo Uganda 70% Bio", "en": "Garçoa Bundibugyo Uganda 70% Organic", "hl": [] },
+    {
+      "k": "p",
+      "de": "Der Kakao [[stammt von]] der Semuliki Cooperative Union (auch SEMCU genannt) in Bundibugyo, einer kakaoreichen Region [[am Fuss des]] Ruwenzori-Gebirges in Uganda. In Uganda wird Kakao [[üblicherweise kaum]] fermentiert. Wir haben aber das Glück, dass SEMCU [[eigene Wege geht]] und ihre Mitglieder sogar [[für|4]] zwei unterschiedliche Fermentationsverfahren [[gewinnen konnte|4]]. Für unsere Bundibugyo 70% fermentieren die Bäuer:innen die Bohnen [[eigens]] [[während sieben Tagen]] unter Bananenblättern, direkt auf ihren Farmen.",
+      "en": "The cocoa [[comes from]] the Semuliki Cooperative Union (also called SEMCU) in Bundibugyo, a cocoa-rich region [[at the foot of the]] Rwenzori Mountains in Uganda. In Uganda, cocoa is [[usually hardly]] fermented. But we are lucky that SEMCU [[goes its own way]] and was even able to [[win|4]] its members [[over to|4]] two different fermentation methods. For our Bundibugyo 70%, the farmers ferment the beans [[specially]] [[for seven days]] under banana leaves, right on their farms.",
+      "hl": [
+        { "p": "stammen von / aus", "m": "to come from, to originate from", "n": "Formal-ish but everyday. Er stammt aus Wien. Das Wort stammt aus dem Lateinischen." },
+        { "p": "am Fuss des Gebirges", "m": "at the foot of the mountains", "n": "Genitive after a noun: am Fuß des Berges. das Gebirge = a mountain range (collective noun)." },
+        { "p": "üblicherweise kaum", "m": "usually hardly / barely", "n": "kaum = hardly, scarcely. Ich habe kaum geschlafen. Combined with the passive: wird kaum fermentiert = is hardly fermented." },
+        { "p": "eigene Wege gehen", "m": "to go one's own way, do things differently", "n": "Idiom. Plural Wege in German where English uses singular 'way'." },
+        { "p": "jemanden für etwas gewinnen", "m": "to win someone over to something", "n": "The für and the verb gewinnen are split across the sentence – look for both. Wir konnten sie für das Projekt gewinnen." },
+        { "p": "eigens", "m": "specially, expressly", "n": "A slightly elevated word = extra, speziell. Das Kleid wurde eigens für sie genäht." },
+        { "p": "während sieben Tagen", "m": "for seven days", "n": "Swiss usage. In Germany you'd normally say sieben Tage lang. während + genitive/dative = during." }
+      ]
+    },
+    {
+      "k": "p",
+      "de": "[[Das schmeckt man]]: Die Schokolade erhält feine, [[teils sogar]] beerige Fruchtnoten und eine ganz eigene Süsse. Eine kleine [[Gaumenfreude]] für dunkle Dezembertage! Auch die Jury der Academy of Chocolate [[war begeistert]] und [[hat ihr]] an den Bean to Bar Chocolate Awards 2023 Silber [[verliehen]].",
+      "en": "[[You can taste it]]: the chocolate gets delicate, [[partly even]] berry-like fruit notes and a sweetness all of its own. A little [[treat for the palate]] for dark December days! The jury of the Academy of Chocolate [[was delighted]] too and [[awarded|5]] [[it|4]] silver at the 2023 Bean to Bar Chocolate Awards.",
+      "hl": [
+        { "p": "Das schmeckt man.", "m": "You can taste it.", "n": "man + verb of perception: Das sieht man / Das hört man / Das merkt man = you can see/hear/tell." },
+        { "p": "teils", "m": "partly, in part", "n": "teils … teils = partly … partly. Das Wetter war teils sonnig, teils regnerisch." },
+        { "p": "die Gaumenfreude", "m": "a treat for the palate, a delight to eat", "n": "der Gaumen = palate. Also: ein Gaumenschmaus (a feast for the palate)." },
+        { "p": "begeistert sein (von)", "m": "to be thrilled / delighted (by)", "n": "Very common. Ich bin begeistert von dem Film. The noun: die Begeisterung." },
+        { "p": "ihr (Dativ)", "m": "to it (the chocolate)", "n": "ihr is dative feminine and refers to die Schokolade, not to a woman. verleihen takes a dative recipient: jemandem etwas verleihen." },
+        { "p": "einen Preis verleihen", "m": "to award / confer a prize", "n": "Perfect: hat … verliehen. Also verleihen = to lend (out): Ich verleihe meine Bücher nicht." }
+      ]
+    },
+    {
+      "k": "p",
+      "de": "Wir wünschen dir [[genussvolle Festtage]] und einen süssen [[Start ins neue Jahr]]. Danke, dass du uns 2026 als Schoggitiger [[begleitet und unterstützt hast]]!",
+      "en": "We wish you [[delicious, enjoyable holidays]] and a sweet [[start to the new year]]. Thank you for [[accompanying and supporting]] us as a Chocolate Tiger in 2026!",
+      "hl": [
+        { "p": "genussvolle Festtage", "m": "enjoyable holidays (full of good things)", "n": "der Genuss = enjoyment, pleasure (esp. food and drink). genussvoll, geniessen. die Festtage = the (Christmas) holidays." },
+        { "p": "ein guter Start ins neue Jahr", "m": "a good start to the new year", "n": "Fixed greeting: Einen guten Rutsch ins neue Jahr! Note ins (in + das, accusative of direction)." },
+        { "p": "jemanden begleiten / unterstützen", "m": "to accompany / to support someone", "n": "Both take the accusative: uns. The dass-clause sends the verbs to the end: … begleitet und unterstützt hast." }
+      ]
+    },
+    { "k": "sign", "de": "Herzliche Grüsse aus der Manufaktur,\ndas Garçoa-Team", "en": "Warm regards from the workshop,\nthe Garçoa team", "hl": [] },
+    {
+      "k": "p",
+      "de": "KREATIV-TIPP: Die Bundibugyo [[gibt es]] auch in einer weissen Hülle. Du kannst sie [[bemalen, bekleben oder beschriften]], [[und schon hast Du]] ein persönliches Last-Minute-Geschenk.",
+      "en": "CREATIVE TIP: The Bundibugyo [[is|0]] also [[available|0]] in a white wrapper. You can [[paint it, stick things on it or write on it]], [[and just like that you have]] a personal last-minute gift.",
+      "hl": [
+        { "p": "es gibt (+ Akk.)", "m": "there is / is available", "n": "Die Schokolade gibt es auch in Weiss = the chocolate also comes in white." },
+        { "p": "bemalen, bekleben, beschriften", "m": "to paint (on), to stick things on, to label / write on", "n": "be- verbs take the object directly: ein Ei bemalen, eine Karte beschriften." },
+        { "p": "und schon …", "m": "and just like that / and there you go", "n": "schon here signals how quickly something happens. Kurz umrühren, und schon ist die Suppe fertig." }
+      ]
+    }
+  ]
+}
+]

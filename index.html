@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>German dual reader</title>
+<meta name="claude:search" content="A side-by-side German–English reader for scanned letters, magazines and documents. German text sits on the left and an English translation on the right, paragraph by paragraph, with tricky phrases highlighted and explained. Tap a phrase to see its meaning and a usage note, star it, and review starred phrases as flashcards. Also known as a parallel text or bilingual reader.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Outfit:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:light-dark(#ffffff,#12131f);--ink:light-dark(#15162a,#ecebf5);--mute:light-dark(#55576e,#a3a5bf);
+--line:light-dark(#e3e3ee,#2a2c42);--band:#2f2fc8;--band2:light-dark(#f1f1fd,#1b1c30);
+--hl:light-dark(#ffe45c,#ffe45c);--hlbg:light-dark(#fff4b0,#4a4220);--hlink:light-dark(#15162a,#fff3b8);--card:light-dark(#ffffff,#1b1c30)}
+:root,:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hl);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,4vw)}
+header{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
+header .wrap{padding-block:22px 0}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:baseline;justify-content:space-between}
+.brand{font-weight:700;font-size:20px}
+.brand span{color:var(--mute);font-weight:400}
+.views{display:flex;gap:6px}
+.views button{background:transparent;border:1.5px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 16px;min-height:44px}
+.views button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.shelf{display:flex;gap:10px;overflow-x:auto;padding-block:20px 0;scroll-snap-type:x mandatory}
+.shelf button{flex:none;scroll-snap-align:start;text-align:left;background:var(--band2);border:1.5px solid transparent;border-bottom:0;color:var(--ink);border-radius:12px 12px 0 0;padding:12px 16px;min-height:44px;max-width:300px}
+.shelf button b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shelf button small{color:var(--mute);font-size:13px}
+.shelf button[aria-current=true]{background:var(--bg);border-color:var(--line);margin-bottom:-1px}
+.dochead{padding-block:28px 8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end}
+.dochead h1{font:600 clamp(30px,4.6vw,48px)/1.05 Literata,Georgia,serif;margin:0 0 8px}
+.dochead .en{color:var(--mute);font-size:18px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);font-size:14px;margin-top:10px}
+.meta b{color:var(--ink);font-weight:600}
+.summary{max-width:68ch;margin:14px 0 0;font-size:17px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tog{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:8px 16px;min-height:44px}
+.tog[aria-pressed=true]{border-color:var(--band);background:var(--band);color:#fff}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;border-bottom:2px solid var(--ink);padding-block:22px 8px;margin-top:20px;position:sticky;top:0;background:var(--bg);z-index:2}
+.cols div{font-weight:700;font-size:14px}
+.cols span{color:var(--mute);font-weight:400}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 56px;border-bottom:1px solid var(--line);padding-block:24px}
+.de,.en{max-width:62ch}
+.de{font:19px/1.8 Literata,Georgia,serif;white-space:pre-line}
+.en{color:var(--ink);opacity:.82;font-size:17px;line-height:1.75;white-space:pre-line}
+.row.h .de,.row.h .en{font:600 22px/1.3 Literata,Georgia,serif;color:var(--ink)}
+.row.h .en{color:var(--mute)}
+.row.meta .de,.row.meta .en{text-align:end;font-size:15px}
+.row.sign .de{font-style:italic}
+mark{background:transparent;color:inherit;border-radius:3px;padding:0 1px;box-shadow:inset 0 -.42em 0 var(--hlbg);cursor:pointer;transition:background .15s}
+.de mark{box-shadow:inset 0 -.5em 0 var(--hl)}
+mark.on{background:var(--hl);color:#15162a;box-shadow:none}
+mark.star::after{content:"★";font-size:.7em;vertical-align:super;margin-left:1px;color:var(--band)}
+.nohl mark{box-shadow:none;cursor:text}
+.nohl mark.star::after{content:none}
+.cover .en{filter:blur(6px);cursor:pointer;user-select:none}
+.cover .row.open .en{filter:none;user-select:auto}
+.side{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;padding-block:36px 56px}
+.side h2{grid-column:1/-1;font:600 28px/1.1 Literata,Georgia,serif;margin:0}
+.note{background:var(--band2);border-radius:14px;padding:18px 20px}
+.note b{display:block;margin-bottom:4px}
+.note p{margin:0;color:var(--mute)}
+#pop{position:fixed;z-index:10;max-width:min(380px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px rgba(10,10,40,.22)}
+#pop[hidden]{display:none}
+#pop .ph{font:600 20px/1.25 Literata,Georgia,serif;margin-right:36px}
+#pop .m{font-weight:600;margin:6px 0 8px;color:var(--band)}
+#pop .n{margin:0;color:var(--mute);font-size:15px}
+#pop .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;font-size:22px;color:var(--mute)}
+.save{margin-top:12px;border:1.5px solid var(--band);background:transparent;color:inherit;border-radius:99px;padding:8px 16px;min-height:44px}
+.save.saved{background:var(--band);color:#fff}
+/* vocabulary */
+.vhead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding-block:28px 16px}
+.vhead h1{font:600 clamp(30px,4.6vw,48px)/1.05 Literata,Georgia,serif;margin:0}
+#q{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:10px 18px;min-height:44px;font-size:16px;width:min(320px,100%)}
+.vlist{list-style:none;margin:0;padding:0 0 56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.vlist li{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;background:var(--card)}
+.vlist .p{font:600 18px/1.3 Literata,Georgia,serif}
+.vlist .m{color:var(--band);font-weight:600}
+.vlist .n,.vlist .src{grid-column:1/-1;color:var(--mute);font-size:14px;margin:0}
+.vlist .src{font-size:13px}
+.vlist .st{grid-row:1/3;grid-column:2;width:44px;height:44px;border:0;background:none;font-size:22px;color:var(--mute)}
+.vlist .st.saved{color:var(--band)}
+.empty{color:var(--mute);padding:24px 0 56px}
+/* flashcards */
+.deck{display:grid;place-items:center;padding-block:20px 56px}
+.fc{width:min(560px,100%);min-height:260px;border-radius:22px;background:var(--band);color:#fff;padding:32px 28px;display:flex;flex-direction:column;justify-content:center;gap:12px;text-align:center;border:0}
+.fc .p{font:600 clamp(24px,4vw,34px)/1.2 Literata,Georgia,serif}
+.fc .m{font-size:19px;font-weight:600}
+.fc .n{opacity:.85;font-size:15px}
+.fc .hint{opacity:.7;font-size:14px}
+.fcnav{display:flex;gap:10px;margin-top:16px;align-items:center;flex-wrap:wrap;justify-content:center}
+.fcnav button{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:8px 18px;min-height:44px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{padding-block:20px 32px}
+#load{padding:40px 0;color:var(--mute)}
+@media(max-width:720px){
+ .dochead{grid-template-columns:1fr}
+ .cols{display:none}
+ .row{grid-template-columns:1fr;gap:8px}
+ .row .en{border-left:3px solid var(--line);padding-left:12px}
+ .row.meta .de,.row.meta .en{text-align:start}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div class="brand">Lesepult <span>· German dual reader</span></div>
+   <div class="views" role="group" aria-label="View">
+    <button id="vRead" aria-pressed="true">Reader</button>
+    <button id="vVocab" aria-pressed="false">Phrases</button>
+    <button id="vCards" aria-pressed="false">Practice</button>
+   </div>
+  </div>
+  <nav class="shelf" id="shelf" aria-label="Documents"></nav>
+ </div>
+</header>
+<main class="wrap" id="main"><p id="load">Loading your documents…</p></main>
+<div id="pop" role="dialog" aria-label="Phrase" hidden></div>
+<footer><div class="wrap">To add a page, send Claude a photo of a German letter, article or document — it will transcribe it, translate it and add it to this shelf. Starred phrases are kept in this browser.</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let docs=[],state={doc:null,view:'read',cover:false,hl:true,q:'',onlySaved:false,card:0,flip:false};
+let saved={};
+try{saved=JSON.parse(localStorage.getItem('lesepult-saved')||'{}')}catch(e){}
+const persist=()=>{try{localStorage.setItem('lesepult-saved',JSON.stringify(saved))}catch(e){}};
+const key=(d,pi,i)=>d.id+'/'+pi+'/'+i;
+
+// [[text|n]] markers -> <mark data-i>
+function marked(t,pi){
+ let n=0,out='',last=0;
+ const re=/\[\[(.+?)(?:\|(\d+))?\]\]/g;let m;
+ while((m=re.exec(t))){
+  const i=m[2]!=null?+m[2]:n;n=Math.max(n,i+1);
+  out+=esc(t.slice(last,m.index))+`<mark tabindex="0" data-p="${pi}" data-i="${i}">${esc(m[1])}</mark>`;
+  last=re.lastIndex;
+ }
+ return out+esc(t.slice(last));
+}
+const cur=()=>docs.find(d=>d.id===state.doc)||docs[0];
+function allPhrases(){
+ const r=[];
+ docs.forEach(d=>d.paras.forEach((p,pi)=>(p.hl||[]).forEach((h,i)=>r.push({...h,doc:d,k:key(d,pi,i)}))));
+ return r;
+}
+
+function shelf(){
+ $('#shelf').innerHTML=docs.map(d=>`<button data-doc="${esc(d.id)}" aria-current="${d.id===state.doc&&state.view==='read'}"><b>${esc(d.title)}</b><small>${esc(d.kind)} · ${esc(d.date)}</small></button>`).join('');
+ ['read','vocab','cards'].forEach(v=>$('#v'+{read:'Read',vocab:'Vocab',cards:'Cards'}[v]).setAttribute('aria-pressed',state.view===v));
+}
+
+function reader(){
+ const d=cur();
+ const nh=d.paras.reduce((a,p)=>a+(p.hl||[]).length,0);
+ $('#main').innerHTML=`
+ <section class="dochead">
+  <div>
+   <h1 lang="de">${esc(d.title)}</h1>
+   <p class="en">${esc(d.titleEn)}</p>
+   <div class="meta"><span><b>${esc(d.kind)}</b> · ${esc(d.source)}</span><span>Level <b>${esc(d.level)}</b></span><span><b>${nh}</b> phrases highlighted</span></div>
+   <p class="summary">${esc(d.summary)}</p>
+  </div>
+  <div class="tools">
+   <button class="tog" id="tHl" aria-pressed="${state.hl}">Highlights</button>
+   <button class="tog" id="tCover" aria-pressed="${state.cover}">Hide English</button>
+  </div>
+ </section>
+ <div class="cols" aria-hidden="true"><div>Deutsch <span>· tap a highlight</span></div><div>English</div></div>
+ <div id="text" class="${state.cover?'cover':''} ${state.hl?'':'nohl'}">
+ ${d.paras.map((p,pi)=>`<div class="row ${esc(p.k)}" data-p="${pi}"><div class="de" lang="de">${marked(p.de,pi)}</div><div class="en" lang="en">${marked(p.en,pi)}</div></div>`).join('')}
+ </div>
+ ${d.notes?.length?`<section class="side"><h2>Worth knowing about this text</h2>${d.notes.map(n=>`<div class="note"><b>${esc(n.t)}</b><p>${esc(n.d)}</p></div>`).join('')}</section>`:''}`;
+ markStars();
+}
+function markStars(){
+ const d=cur();
+ document.querySelectorAll('#text mark').forEach(m=>m.classList.toggle('star',!!saved[key(d,m.dataset.p,m.dataset.i)]&&m.closest('.de')));
+}
+
+function vocab(){
+ const q=state.q.toLowerCase();
+ const list=allPhrases().filter(h=>(!state.onlySaved||saved[h.k])&&(!q||(h.p+' '+h.m+' '+h.n).toLowerCase().includes(q)));
+ $('#main').innerHTML=`
+ <div class="vhead"><h1>Phrases to learn</h1>
+  <div class="tools"><input id="q" type="search" placeholder="Search German or English" value="${esc(state.q)}" aria-label="Search phrases">
+  <button class="tog" id="tSaved" aria-pressed="${state.onlySaved}">★ Starred only</button></div></div>
+ ${list.length?`<ul class="vlist">${list.map(h=>`<li><div class="p" lang="de">${esc(h.p)}</div><button class="st ${saved[h.k]?'saved':''}" data-k="${esc(h.k)}" aria-label="Star">${saved[h.k]?'★':'☆'}</button><div class="m">${esc(h.m)}</div><p class="n">${esc(h.n)}</p><p class="src">${esc(h.doc.title)}</p></li>`).join('')}</ul>`:`<p class="empty">${state.onlySaved?'No starred phrases yet. Tap a highlight in the reader and press “Star this phrase”.':'Nothing matches.'}</p>`}`;
+ const q2=$('#q');q2.oninput=()=>{state.q=q2.value;const p=q2.selectionStart;vocab();const n=$('#q');n.focus();n.setSelectionRange(p,p)};
+}
+
+function cards(){
+ let pool=allPhrases().filter(h=>saved[h.k]);
+ const fromSaved=pool.length>0;if(!fromSaved)pool=allPhrases();
+ if(!pool.length){$('#main').innerHTML='<p class="empty">No phrases yet.</p>';return}
+ state.card=((state.card%pool.length)+pool.length)%pool.length;
+ const h=pool[state.card];
+ $('#main').innerHTML=`
+ <div class="vhead"><h1>Practice</h1><span style="color:var(--mute)">${fromSaved?'Your starred phrases':'All phrases — star some to practise just those'} · ${state.card+1} of ${pool.length}</span></div>
+ <div class="deck">
+  <button class="fc" id="fc" aria-label="Flip card">
+   <div class="p" lang="de">${esc(h.p)}</div>
+   ${state.flip?`<div class="m">${esc(h.m)}</div><div class="n">${esc(h.n)}</div>`:'<div class="hint">What does it mean? Tap to check.</div>'}
+  </button>
+  <div class="fcnav"><button id="prev">← Previous</button><button id="shuf">Shuffle</button><button id="next">Next →</button></div>
+ </div>`;
+}
+
+function render(){shelf();hide();({read:reader,vocab,cards})[state.view]();window.claude?.hot?.snapshot?.(()=>state)}
+
+// popover
+const pop=$('#pop');let popFor=null;
+function hide(){pop.hidden=true;document.querySelectorAll('mark.on').forEach(m=>m.classList.remove('on'));popFor=null}
+function show(m){
+ const d=cur(),pi=+m.dataset.p,i=+m.dataset.i,h=d.paras[pi].hl[i];if(!h)return;
+ hide();popFor=m;
+ document.querySelectorAll(`#text mark[data-p="${pi}"][data-i="${i}"]`).forEach(x=>x.classList.add('on'));
+ const k=key(d,pi,i);
+ pop.innerHTML=`<button class="x" aria-label="Close">×</button><div class="ph" lang="de">${esc(h.p)}</div><div class="m">${esc(h.m)}</div><p class="n">${esc(h.n)}</p><button class="save ${saved[k]?'saved':''}" data-k="${esc(k)}">${saved[k]?'★ Starred':'☆ Star this phrase'}</button>`;
+ pop.hidden=false;
+ const r=m.getBoundingClientRect(),pw=pop.offsetWidth,ph=pop.offsetHeight;
+ let x=Math.min(Math.max(16,r.left),innerWidth-pw-16),y=r.bottom+8;
+ if(y+ph>innerHeight-8)y=Math.max(8,r.top-ph-8);
+ pop.style.left=x+'px';pop.style.top=y+'px';
+}
+function toggleSave(k){if(saved[k])delete saved[k];else saved[k]=1;persist()}
+
+document.addEventListener('click',e=>{
+ const t=e.target;
+ const b=t.closest('[data-doc]');if(b){state.doc=b.dataset.doc;state.view='read';location.hash=state.doc;render();scrollTo(0,0);return}
+ if(t.closest('#vRead')){state.view='read';render();return}
+ if(t.closest('#vVocab')){state.view='vocab';render();return}
+ if(t.closest('#vCards')){state.view='cards';state.flip=false;render();return}
+ if(t.closest('#tHl')){state.hl=!state.hl;render();return}
+ if(t.closest('#tCover')){state.cover=!state.cover;render();return}
+ if(t.closest('#tSaved')){state.onlySaved=!state.onlySaved;vocab();return}
+ if(t.closest('#fc')){state.flip=!state.flip;cards();return}
+ if(t.closest('#next')){state.card++;state.flip=false;cards();return}
+ if(t.closest('#prev')){state.card--;state.flip=false;cards();return}
+ if(t.closest('#shuf')){state.card=Math.floor(Math.random()*999);state.flip=false;cards();return}
+ const st=t.closest('.st');if(st){toggleSave(st.dataset.k);vocab();return}
+ const sv=t.closest('.save');if(sv){toggleSave(sv.dataset.k);const on=!!saved[sv.dataset.k];sv.classList.toggle('saved',on);sv.textContent=on?'★ Starred':'☆ Star this phrase';markStars();return}
+ if(t.closest('#pop .x')){hide();return}
+ if(t.closest('#pop'))return;
+ const row=t.closest('.cover .row');
+ const m=t.closest('#text:not(.nohl) mark');
+ if(m&&!(row&&m.closest('.en')&&!row.classList.contains('open'))){m===popFor?hide():show(m);return}
+ if(row&&t.closest('.en')){row.classList.toggle('open');return}
+ hide();
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')hide();
+ if((e.key==='Enter'||e.key===' ')&&e.target.matches('#text:not(.nohl) mark')){e.preventDefault();show(e.target)}
+ if(state.view==='cards'&&!e.target.matches('input')){if(e.key==='ArrowRight'){state.card++;state.flip=false;cards()}if(e.key==='ArrowLeft'){state.card--;state.flip=false;cards()}}
+});
+// hover pairing on pointer devices
+document.addEventListener('pointerover',e=>{
+ const m=e.target.closest?.('#text:not(.nohl) mark');if(!m||e.pointerType==='touch')return;
+ document.querySelectorAll(`#text mark[data-p="${m.dataset.p}"][data-i="${m.dataset.i}"]`).forEach(x=>x.classList.add('on'));
+});
+document.addEventListener('pointerout',e=>{
+ const m=e.target.closest?.('#text mark');if(!m||popFor)return;
+ document.querySelectorAll('#text mark.on').forEach(x=>x.classList.remove('on'));
+});
+addEventListener('scroll',()=>{if(popFor)hide()},{passive:true});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(docs.some(d=>d.id===h)){state.doc=h;state.view='read';render()}});
+addEventListener('claude:export',e=>e.detail.setRows('#main',allPhrases().map(h=>({Phrase:h.p,Meaning:h.m,Note:h.n,Document:h.doc.title,Starred:saved[h.k]?'yes':''}))));
+
+async function start(prev){
+ try{const r=await fetch('docs.json');docs=await r.json()}catch(e){$('#main').innerHTML='<p id="load">Could not load the documents.</p>';return}
+ docs.sort((a,b)=>String(b.added).localeCompare(String(a.added)));
+ if(prev&&prev.view)Object.assign(state,prev);
+ const h=location.hash.slice(1);
+ if(docs.some(d=>d.id===h))state.doc=h;
+ if(!docs.some(d=>d.id===state.doc))state.doc=docs[0]?.id;
+ render();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
