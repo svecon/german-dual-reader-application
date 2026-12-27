@@ -4,7 +4,9 @@ A side-by-side German–English reader for scanned German texts (letters, magazi
 German on the left, English on the right, paragraph by paragraph, with useful phrases
 highlighted and explained. Starred phrases can be reviewed as flashcards.
 
-Hosted as a Claude artifact: https://claude.ai/artifact/6nnwZwGs3fuvahw13i98KC
+Live on GitHub Pages: https://svecon.github.io/german-dual-reader-application/
+
+Also hosted as a Claude artifact: https://claude.ai/artifact/6nnwZwGs3fuvahw13i98KC
 
 ## Files
 

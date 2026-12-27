@@ -1,5 +1,5 @@
 [
-{
+ {
   "id": "garcoa-dezember-2026",
   "title": "Schoggitiger – Das Abonnement",
   "titleEn": "Chocolate Tiger – The Subscription",
@@ -10,73 +10,605 @@
   "kind": "Letter",
   "summary": "A friendly Christmas letter from a Swiss bean-to-bar chocolate maker, introducing this month's bar: an organic 70% dark chocolate from Uganda.",
   "notes": [
-    { "t": "Swiss Standard German: no ß", "d": "Switzerland never uses ß. You'll see geniessen, Süsse, Grüsse, weissen, Fuss – in Germany: genießen, Süße, Grüße, weißen, Fuß." },
-    { "t": "Schoggi = Schokolade", "d": "Schoggi is the Swiss German word for chocolate. Schoggitiger (chocolate tiger) is a playful name for the subscribers; Schoggimanufaktur and Schoggizeit are made-up compounds in the same spirit." },
-    { "t": "Gender-inclusive forms", "d": "Bäuer:innen uses a colon to include both Bauern and Bäuerinnen. Klassikerin is feminine because it refers to die Schokolade – a cheeky touch, usually you'd say der Klassiker." },
-    { "t": "Verbs with be-", "d": "bemalen, bekleben, beschriften: the prefix be- turns an activity (malen, kleben, schreiben) into something you do to an object, which becomes the accusative: Du kannst sie bemalen – you can paint it." }
+   {
+    "t": "Swiss Standard German: no ß",
+    "d": "Switzerland never uses ß. You'll see geniessen, Süsse, Grüsse, weissen, Fuss – in Germany: genießen, Süße, Grüße, weißen, Fuß."
+   },
+   {
+    "t": "Schoggi = Schokolade",
+    "d": "Schoggi is the Swiss German word for chocolate. Schoggitiger (chocolate tiger) is a playful name for the subscribers; Schoggimanufaktur and Schoggizeit are made-up compounds in the same spirit."
+   },
+   {
+    "t": "Gender-inclusive forms",
+    "d": "Bäuer:innen uses a colon to include both Bauern and Bäuerinnen. Klassikerin is feminine because it refers to die Schokolade – a cheeky touch, usually you'd say der Klassiker."
+   },
+   {
+    "t": "Verbs with be-",
+    "d": "bemalen, bekleben, beschriften: the prefix be- turns an activity (malen, kleben, schreiben) into something you do to an object, which becomes the accusative: Du kannst sie bemalen – you can paint it."
+   }
   ],
   "paras": [
-    { "k": "meta", "de": "Dezember 2026", "en": "December 2026", "hl": [] },
-    { "k": "p", "de": "Lieber Schoggitiger,", "en": "Dear Chocolate Tiger,", "hl": [] },
-    {
-      "k": "p",
-      "de": "Bei uns in der Schoggimanufaktur [[läuft alles und alle auf Hochtouren]]. Weihnachtszeit ist Schoggizeit und wir sind im absoluten [[Weihnachtsstrudel]], darum hoffen wir, dass du [[etwas Ruhe findest]], um unsere Klassikerin zu geniessen:",
-      "en": "Here at the chocolate workshop, [[everything and everyone is running at full speed]]. Christmas time is chocolate time and we are in an absolute [[Christmas whirl]], so we hope that you [[find a little peace and quiet]] to enjoy our classic:",
-      "hl": [
-        { "p": "auf Hochtouren laufen", "m": "to run at full speed, to be flat out", "n": "From engines running at high revs (Touren). Very common for busy times: Die Vorbereitungen laufen auf Hochtouren." },
-        { "p": "der Strudel", "m": "whirlpool, vortex – and the pastry", "n": "Wordplay: im Strudel sein = caught in a whirl of activity, and Strudel is also a baked dessert. Weihnachtsstrudel works both ways." },
-        { "p": "Ruhe finden", "m": "to find (some) peace and quiet", "n": "etwas here means 'a little', not 'something'. Compare: etwas Zeit, etwas Geduld." }
-      ]
-    },
-    { "k": "h", "de": "Garçoa Bundibugyo Uganda 70% Bio", "en": "Garçoa Bundibugyo Uganda 70% Organic", "hl": [] },
-    {
-      "k": "p",
-      "de": "Der Kakao [[stammt von]] der Semuliki Cooperative Union (auch SEMCU genannt) in Bundibugyo, einer kakaoreichen Region [[am Fuss des]] Ruwenzori-Gebirges in Uganda. In Uganda wird Kakao [[üblicherweise kaum]] fermentiert. Wir haben aber das Glück, dass SEMCU [[eigene Wege geht]] und ihre Mitglieder sogar [[für|4]] zwei unterschiedliche Fermentationsverfahren [[gewinnen konnte|4]]. Für unsere Bundibugyo 70% fermentieren die Bäuer:innen die Bohnen [[eigens]] [[während sieben Tagen]] unter Bananenblättern, direkt auf ihren Farmen.",
-      "en": "The cocoa [[comes from]] the Semuliki Cooperative Union (also called SEMCU) in Bundibugyo, a cocoa-rich region [[at the foot of the]] Rwenzori Mountains in Uganda. In Uganda, cocoa is [[usually hardly]] fermented. But we are lucky that SEMCU [[goes its own way]] and was even able to [[win|4]] its members [[over to|4]] two different fermentation methods. For our Bundibugyo 70%, the farmers ferment the beans [[specially]] [[for seven days]] under banana leaves, right on their farms.",
-      "hl": [
-        { "p": "stammen von / aus", "m": "to come from, to originate from", "n": "Formal-ish but everyday. Er stammt aus Wien. Das Wort stammt aus dem Lateinischen." },
-        { "p": "am Fuss des Gebirges", "m": "at the foot of the mountains", "n": "Genitive after a noun: am Fuß des Berges. das Gebirge = a mountain range (collective noun)." },
-        { "p": "üblicherweise kaum", "m": "usually hardly / barely", "n": "kaum = hardly, scarcely. Ich habe kaum geschlafen. Combined with the passive: wird kaum fermentiert = is hardly fermented." },
-        { "p": "eigene Wege gehen", "m": "to go one's own way, do things differently", "n": "Idiom. Plural Wege in German where English uses singular 'way'." },
-        { "p": "jemanden für etwas gewinnen", "m": "to win someone over to something", "n": "The für and the verb gewinnen are split across the sentence – look for both. Wir konnten sie für das Projekt gewinnen." },
-        { "p": "eigens", "m": "specially, expressly", "n": "A slightly elevated word = extra, speziell. Das Kleid wurde eigens für sie genäht." },
-        { "p": "während sieben Tagen", "m": "for seven days", "n": "Swiss usage. In Germany you'd normally say sieben Tage lang. während + genitive/dative = during." }
-      ]
-    },
-    {
-      "k": "p",
-      "de": "[[Das schmeckt man]]: Die Schokolade erhält feine, [[teils sogar]] beerige Fruchtnoten und eine ganz eigene Süsse. Eine kleine [[Gaumenfreude]] für dunkle Dezembertage! Auch die Jury der Academy of Chocolate [[war begeistert]] und [[hat ihr]] an den Bean to Bar Chocolate Awards 2023 Silber [[verliehen]].",
-      "en": "[[You can taste it]]: the chocolate gets delicate, [[partly even]] berry-like fruit notes and a sweetness all of its own. A little [[treat for the palate]] for dark December days! The jury of the Academy of Chocolate [[was delighted]] too and [[awarded|5]] [[it|4]] silver at the 2023 Bean to Bar Chocolate Awards.",
-      "hl": [
-        { "p": "Das schmeckt man.", "m": "You can taste it.", "n": "man + verb of perception: Das sieht man / Das hört man / Das merkt man = you can see/hear/tell." },
-        { "p": "teils", "m": "partly, in part", "n": "teils … teils = partly … partly. Das Wetter war teils sonnig, teils regnerisch." },
-        { "p": "die Gaumenfreude", "m": "a treat for the palate, a delight to eat", "n": "der Gaumen = palate. Also: ein Gaumenschmaus (a feast for the palate)." },
-        { "p": "begeistert sein (von)", "m": "to be thrilled / delighted (by)", "n": "Very common. Ich bin begeistert von dem Film. The noun: die Begeisterung." },
-        { "p": "ihr (Dativ)", "m": "to it (the chocolate)", "n": "ihr is dative feminine and refers to die Schokolade, not to a woman. verleihen takes a dative recipient: jemandem etwas verleihen." },
-        { "p": "einen Preis verleihen", "m": "to award / confer a prize", "n": "Perfect: hat … verliehen. Also verleihen = to lend (out): Ich verleihe meine Bücher nicht." }
-      ]
-    },
-    {
-      "k": "p",
-      "de": "Wir wünschen dir [[genussvolle Festtage]] und einen süssen [[Start ins neue Jahr]]. Danke, dass du uns 2026 als Schoggitiger [[begleitet und unterstützt hast]]!",
-      "en": "We wish you [[delicious, enjoyable holidays]] and a sweet [[start to the new year]]. Thank you for [[accompanying and supporting]] us as a Chocolate Tiger in 2026!",
-      "hl": [
-        { "p": "genussvolle Festtage", "m": "enjoyable holidays (full of good things)", "n": "der Genuss = enjoyment, pleasure (esp. food and drink). genussvoll, geniessen. die Festtage = the (Christmas) holidays." },
-        { "p": "ein guter Start ins neue Jahr", "m": "a good start to the new year", "n": "Fixed greeting: Einen guten Rutsch ins neue Jahr! Note ins (in + das, accusative of direction)." },
-        { "p": "jemanden begleiten / unterstützen", "m": "to accompany / to support someone", "n": "Both take the accusative: uns. The dass-clause sends the verbs to the end: … begleitet und unterstützt hast." }
-      ]
-    },
-    { "k": "sign", "de": "Herzliche Grüsse aus der Manufaktur,\ndas Garçoa-Team", "en": "Warm regards from the workshop,\nthe Garçoa team", "hl": [] },
-    {
-      "k": "p",
-      "de": "KREATIV-TIPP: Die Bundibugyo [[gibt es]] auch in einer weissen Hülle. Du kannst sie [[bemalen, bekleben oder beschriften]], [[und schon hast Du]] ein persönliches Last-Minute-Geschenk.",
-      "en": "CREATIVE TIP: The Bundibugyo [[is|0]] also [[available|0]] in a white wrapper. You can [[paint it, stick things on it or write on it]], [[and just like that you have]] a personal last-minute gift.",
-      "hl": [
-        { "p": "es gibt (+ Akk.)", "m": "there is / is available", "n": "Die Schokolade gibt es auch in Weiss = the chocolate also comes in white." },
-        { "p": "bemalen, bekleben, beschriften", "m": "to paint (on), to stick things on, to label / write on", "n": "be- verbs take the object directly: ein Ei bemalen, eine Karte beschriften." },
-        { "p": "und schon …", "m": "and just like that / and there you go", "n": "schon here signals how quickly something happens. Kurz umrühren, und schon ist die Suppe fertig." }
-      ]
-    }
+   {
+    "k": "meta",
+    "de": "Dezember 2026",
+    "en": "December 2026",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Lieber Schoggitiger,",
+    "en": "Dear Chocolate Tiger,",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Bei uns in der Schoggimanufaktur [[läuft alles und alle auf Hochtouren]]. Weihnachtszeit ist Schoggizeit und wir sind im absoluten [[Weihnachtsstrudel]], darum hoffen wir, dass du [[etwas Ruhe findest]], um unsere Klassikerin zu geniessen:",
+    "en": "Here at the chocolate workshop, [[everything and everyone is running at full speed]]. Christmas time is chocolate time and we are in an absolute [[Christmas whirl]], so we hope that you [[find a little peace and quiet]] to enjoy our classic:",
+    "hl": [
+     {
+      "p": "auf Hochtouren laufen",
+      "m": "to run at full speed, to be flat out",
+      "n": "From engines running at high revs (Touren). Very common for busy times: Die Vorbereitungen laufen auf Hochtouren."
+     },
+     {
+      "p": "der Strudel",
+      "m": "whirlpool, vortex – and the pastry",
+      "n": "Wordplay: im Strudel sein = caught in a whirl of activity, and Strudel is also a baked dessert. Weihnachtsstrudel works both ways."
+     },
+     {
+      "p": "Ruhe finden",
+      "m": "to find (some) peace and quiet",
+      "n": "etwas here means 'a little', not 'something'. Compare: etwas Zeit, etwas Geduld."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Garçoa Bundibugyo Uganda 70% Bio",
+    "en": "Garçoa Bundibugyo Uganda 70% Organic",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Der Kakao [[stammt von]] der Semuliki Cooperative Union (auch SEMCU genannt) in Bundibugyo, einer kakaoreichen Region [[am Fuss des]] Ruwenzori-Gebirges in Uganda. In Uganda wird Kakao [[üblicherweise kaum]] fermentiert. Wir haben aber das Glück, dass SEMCU [[eigene Wege geht]] und ihre Mitglieder sogar [[für|4]] zwei unterschiedliche Fermentationsverfahren [[gewinnen konnte|4]]. Für unsere Bundibugyo 70% fermentieren die Bäuer:innen die Bohnen [[eigens]] [[während sieben Tagen]] unter Bananenblättern, direkt auf ihren Farmen.",
+    "en": "The cocoa [[comes from]] the Semuliki Cooperative Union (also called SEMCU) in Bundibugyo, a cocoa-rich region [[at the foot of the]] Rwenzori Mountains in Uganda. In Uganda, cocoa is [[usually hardly]] fermented. But we are lucky that SEMCU [[goes its own way]] and was even able to [[win|4]] its members [[over to|4]] two different fermentation methods. For our Bundibugyo 70%, the farmers ferment the beans [[specially]] [[for seven days]] under banana leaves, right on their farms.",
+    "hl": [
+     {
+      "p": "stammen von / aus",
+      "m": "to come from, to originate from",
+      "n": "Formal-ish but everyday. Er stammt aus Wien. Das Wort stammt aus dem Lateinischen."
+     },
+     {
+      "p": "am Fuss des Gebirges",
+      "m": "at the foot of the mountains",
+      "n": "Genitive after a noun: am Fuß des Berges. das Gebirge = a mountain range (collective noun)."
+     },
+     {
+      "p": "üblicherweise kaum",
+      "m": "usually hardly / barely",
+      "n": "kaum = hardly, scarcely. Ich habe kaum geschlafen. Combined with the passive: wird kaum fermentiert = is hardly fermented."
+     },
+     {
+      "p": "eigene Wege gehen",
+      "m": "to go one's own way, do things differently",
+      "n": "Idiom. Plural Wege in German where English uses singular 'way'."
+     },
+     {
+      "p": "jemanden für etwas gewinnen",
+      "m": "to win someone over to something",
+      "n": "The für and the verb gewinnen are split across the sentence – look for both. Wir konnten sie für das Projekt gewinnen."
+     },
+     {
+      "p": "eigens",
+      "m": "specially, expressly",
+      "n": "A slightly elevated word = extra, speziell. Das Kleid wurde eigens für sie genäht."
+     },
+     {
+      "p": "während sieben Tagen",
+      "m": "for seven days",
+      "n": "Swiss usage. In Germany you'd normally say sieben Tage lang. während + genitive/dative = during."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "[[Das schmeckt man]]: Die Schokolade erhält feine, [[teils sogar]] beerige Fruchtnoten und eine ganz eigene Süsse. Eine kleine [[Gaumenfreude]] für dunkle Dezembertage! Auch die Jury der Academy of Chocolate [[war begeistert]] und [[hat ihr]] an den Bean to Bar Chocolate Awards 2023 Silber [[verliehen]].",
+    "en": "[[You can taste it]]: the chocolate gets delicate, [[partly even]] berry-like fruit notes and a sweetness all of its own. A little [[treat for the palate]] for dark December days! The jury of the Academy of Chocolate [[was delighted]] too and [[awarded|5]] [[it|4]] silver at the 2023 Bean to Bar Chocolate Awards.",
+    "hl": [
+     {
+      "p": "Das schmeckt man.",
+      "m": "You can taste it.",
+      "n": "man + verb of perception: Das sieht man / Das hört man / Das merkt man = you can see/hear/tell."
+     },
+     {
+      "p": "teils",
+      "m": "partly, in part",
+      "n": "teils … teils = partly … partly. Das Wetter war teils sonnig, teils regnerisch."
+     },
+     {
+      "p": "die Gaumenfreude",
+      "m": "a treat for the palate, a delight to eat",
+      "n": "der Gaumen = palate. Also: ein Gaumenschmaus (a feast for the palate)."
+     },
+     {
+      "p": "begeistert sein (von)",
+      "m": "to be thrilled / delighted (by)",
+      "n": "Very common. Ich bin begeistert von dem Film. The noun: die Begeisterung."
+     },
+     {
+      "p": "ihr (Dativ)",
+      "m": "to it (the chocolate)",
+      "n": "ihr is dative feminine and refers to die Schokolade, not to a woman. verleihen takes a dative recipient: jemandem etwas verleihen."
+     },
+     {
+      "p": "einen Preis verleihen",
+      "m": "to award / confer a prize",
+      "n": "Perfect: hat … verliehen. Also verleihen = to lend (out): Ich verleihe meine Bücher nicht."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Wir wünschen dir [[genussvolle Festtage]] und einen süssen [[Start ins neue Jahr]]. Danke, dass du uns 2026 als Schoggitiger [[begleitet und unterstützt hast]]!",
+    "en": "We wish you [[delicious, enjoyable holidays]] and a sweet [[start to the new year]]. Thank you for [[accompanying and supporting]] us as a Chocolate Tiger in 2026!",
+    "hl": [
+     {
+      "p": "genussvolle Festtage",
+      "m": "enjoyable holidays (full of good things)",
+      "n": "der Genuss = enjoyment, pleasure (esp. food and drink). genussvoll, geniessen. die Festtage = the (Christmas) holidays."
+     },
+     {
+      "p": "ein guter Start ins neue Jahr",
+      "m": "a good start to the new year",
+      "n": "Fixed greeting: Einen guten Rutsch ins neue Jahr! Note ins (in + das, accusative of direction)."
+     },
+     {
+      "p": "jemanden begleiten / unterstützen",
+      "m": "to accompany / to support someone",
+      "n": "Both take the accusative: uns. The dass-clause sends the verbs to the end: … begleitet und unterstützt hast."
+     }
+    ]
+   },
+   {
+    "k": "sign",
+    "de": "Herzliche Grüsse aus der Manufaktur,\ndas Garçoa-Team",
+    "en": "Warm regards from the workshop,\nthe Garçoa team",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "KREATIV-TIPP: Die Bundibugyo [[gibt es]] auch in einer weissen Hülle. Du kannst sie [[bemalen, bekleben oder beschriften]], [[und schon hast Du]] ein persönliches Last-Minute-Geschenk.",
+    "en": "CREATIVE TIP: The Bundibugyo [[is|0]] also [[available|0]] in a white wrapper. You can [[paint it, stick things on it or write on it]], [[and just like that you have]] a personal last-minute gift.",
+    "hl": [
+     {
+      "p": "es gibt (+ Akk.)",
+      "m": "there is / is available",
+      "n": "Die Schokolade gibt es auch in Weiss = the chocolate also comes in white."
+     },
+     {
+      "p": "bemalen, bekleben, beschriften",
+      "m": "to paint (on), to stick things on, to label / write on",
+      "n": "be- verbs take the object directly: ein Ei bemalen, eine Karte beschriften."
+     },
+     {
+      "p": "und schon …",
+      "m": "and just like that / and there you go",
+      "n": "schon here signals how quickly something happens. Kurz umrühren, und schon ist die Suppe fertig."
+     }
+    ]
+   }
   ]
-}
+ },
+ {
+  "id": "zh-burgunderblutalgen-2021",
+  "title": "Burgunderblutalgen",
+  "titleEn": "Burgundy blood algae",
+  "source": "Information sheet, Canton of Zurich (Health and Building Departments)",
+  "date": "24. Juni 2021",
+  "added": "2026-12-27",
+  "level": "B2",
+  "kind": "Information sheet",
+  "summary": "An official leaflet explaining the red films that appear on Lake Zurich in autumn: what these algae are, why climate change helps them, and how swimmers and dog owners should protect themselves.",
+  "notes": [
+   {
+    "t": "Instructions with the bare infinitive",
+    "d": "Official leaflets, signs and recipes give instructions with an infinitive at the end and no subject: Verschlucken von Wasser vermeiden. Nach dem Baden gut duschen. It's polite and impersonal, like 'Avoid …' in English."
+   },
+   {
+    "t": "Verb-first conditionals",
+    "d": "Formal German often drops wenn and starts the clause with the verb: Treibt der Wind …, können … / Gelangen Burgunderblutalgen in Tiefen …, werden … Read them as 'If …'."
+   },
+   {
+    "t": "Passive everywhere",
+    "d": "Scientific and official texts like the passive: werden … bezeichnet, wird … gemischt, konnte … verlängert werden, muss damit gerechnet werden (an impersonal passive with no subject at all)."
+   },
+   {
+    "t": "Long compound nouns",
+    "d": "Burgunderblutalge = Burgunder (Burgundy wine) + Blut (blood) + Alge, named after the wine-red colour. Break others down the same way: Schönwetter·periode, Tiefen·mischung, Oberflächen·wasser, Verhaltens·regel."
+   },
+   {
+    "t": "Swiss spelling again",
+    "d": "No ß in Switzerland: grössere, fingernagelgross, Grösse. In Germany: größere, fingernagelgroß."
+   }
+  ],
+  "paras": [
+   {
+    "k": "meta",
+    "de": "Kanton Zürich · Gesundheitsdirektion · Baudirektion · 24. Juni 2021",
+    "en": "Canton of Zurich · Health Department · Building Department · 24 June 2021",
+    "hl": []
+   },
+   {
+    "k": "h",
+    "de": "Farbe auf dem See?",
+    "en": "Colour on the lake?",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Fast jeden Herbst sieht man auf dem Zürichsee rötliche Filme auf der Wasseroberfläche. [[Es handelt sich dabei um|0]] Ansammlungen von Planktothrix rubescens. [[Im Volksmund|1]] spricht man von Burgunderblutalgen. Unter dem Mikroskop [[sind|2]] feine Fäden mit rötlichen Pigmenten [[zu erkennen|2]]. Die Organismen gehören zu den Blaualgen, was [[auf den ersten Blick|3]] [[aufgrund|4]] ihrer auffälligen Rotfärbung [[widersprüchlich erscheinen mag|5]]. Blaualgen haben wie Bakterien einfach gebaute Zellen ohne echten Zellkern. In der Wissenschaft [[werden sie als Cyanobakterien bezeichnet|6]]. Einige Blaualgenarten können [[Stoffwechselprodukte|7]] bilden, die für Mensch und Tier toxisch sind. Bei Massenvorkommen von Blaualgen [[ist daher Vorsicht geboten|8]].",
+    "en": "Almost every autumn you can see reddish films on the surface of Lake Zurich. [[These are|0]] accumulations of Planktothrix rubescens. [[In everyday language|1]] they are called Burgundy blood algae. Under the microscope, fine threads with reddish pigments [[can be seen|2]]. The organisms belong to the blue-green algae, which [[at first glance|3]] [[may seem contradictory|5]] [[given|4]] their striking red colour. Like bacteria, blue-green algae have simply built cells without a true nucleus. In science [[they are called cyanobacteria|6]]. Some species of blue-green algae can produce [[metabolic products|7]] that are toxic to humans and animals. When blue-green algae occur in large numbers, [[caution is therefore advised|8]].",
+    "hl": [
+     {
+      "p": "es handelt sich um (+ Akk.)",
+      "m": "it is / these are / it's a matter of",
+      "n": "Very common in formal German to say what something is. Es handelt sich um einen Fehler = it's a mistake. Here with dabei: 'in this case'."
+     },
+     {
+      "p": "im Volksmund",
+      "m": "in everyday / popular language",
+      "n": "The name ordinary people use, as opposed to the scientific one."
+     },
+     {
+      "p": "sein + zu + Infinitiv",
+      "m": "can be … / must be …",
+      "n": "A passive with a modal meaning: sind zu erkennen = können erkannt werden (can be seen). Also: Die Tür ist abzuschliessen = must be locked."
+     },
+     {
+      "p": "auf den ersten Blick",
+      "m": "at first glance",
+      "n": "Fixed phrase. Opposite: auf den zweiten Blick = on closer inspection."
+     },
+     {
+      "p": "aufgrund (+ Gen.)",
+      "m": "because of, due to",
+      "n": "Formal preposition with the genitive: aufgrund ihrer Rotfärbung, aufgrund des Wetters."
+     },
+     {
+      "p": "… mag widersprüchlich erscheinen",
+      "m": "may seem contradictory",
+      "n": "mögen here means 'may' (a concession), not 'to like': Das mag sein, aber … = that may be so, but …"
+     },
+     {
+      "p": "jemanden / etwas als … bezeichnen",
+      "m": "to call / describe something as …",
+      "n": "Passive here: sie werden als Cyanobakterien bezeichnet = they are called cyanobacteria."
+     },
+     {
+      "p": "das Stoffwechselprodukt",
+      "m": "metabolic product, metabolite",
+      "n": "der Stoffwechsel = metabolism (literally 'exchange of substances')."
+     },
+     {
+      "p": "Vorsicht ist geboten",
+      "m": "caution is advised",
+      "n": "Fixed formal phrase from gebieten (to command). You'll see it on warning signs and in official notices."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Burgunderblutalgen im Zürichsee",
+    "en": "Burgundy blood algae in Lake Zurich",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Burgunderblutalgen dominieren [[seit mehreren Jahrzehnten|0]] das pflanzliche Plankton des Zürichsees. Im Frühling, wenn [[sich das Wasser an der Oberfläche erwärmt|1]], [[schichten|2]] sie [[sich|2]] in einer Tiefe von 10 bis 15 Metern [[ein|2]]. Diese Art kann sich in der Tiefe stark [[vermehren|3]], weil sie mit wenig Licht [[auskommt|4]]. An der Seeoberfläche bleibt das Wasser klar. Im Herbst kühlt sich das Oberflächenwasser ab und wird durch Einfluss von Wind mit tiefer liegenden Schichten gemischt. [[Dadurch|5]] [[gelangen|6]] die Burgunderblutalgen an die Oberfläche. Es bilden sich auffällige, rötliche Filme auf dem See, oder die Blaualgenfäden [[klumpen|7]] zu fingernagelgrossen Ansammlungen [[zusammen|7]]. [[Treibt der Wind diese Ansammlungen ans Ufer|8]], können grössere Algenteppiche entstehen.",
+    "en": "Burgundy blood algae have dominated the plant plankton of Lake Zurich [[for several decades|0]]. In spring, when [[the water at the surface warms up|1]], they [[settle into a layer|2]] at a depth of 10 to 15 metres. This species can [[multiply|3]] strongly in the depths because it [[gets by|4]] with little light. At the surface the water stays clear. In autumn the surface water cools down and, under the influence of wind, is mixed with deeper layers. [[As a result|5]], the algae [[reach|6]] the surface. Striking reddish films form on the lake, or the algal threads [[clump together|7]] into fingernail-sized clusters. [[If the wind drives these clusters to the shore|8]], larger carpets of algae can form.",
+    "hl": [
+     {
+      "p": "seit + Dativ (mit Präsens)",
+      "m": "for (a period up to now)",
+      "n": "German uses the present tense where English uses the present perfect: Sie dominieren seit Jahrzehnten = they have dominated for decades."
+     },
+     {
+      "p": "sich erwärmen / sich abkühlen",
+      "m": "to warm up / to cool down",
+      "n": "Reflexive in German when the thing itself changes temperature: Das Wasser erwärmt sich. Later: kühlt sich … ab."
+     },
+     {
+      "p": "sich einschichten",
+      "m": "to form a layer, to settle in a layer",
+      "n": "Separable and reflexive, so it splits in three: sie schichten sich … ein."
+     },
+     {
+      "p": "sich vermehren",
+      "m": "to multiply, to reproduce",
+      "n": "Also used for money or problems: Die Probleme vermehren sich."
+     },
+     {
+      "p": "mit etwas auskommen",
+      "m": "to get by / manage with something",
+      "n": "Ich komme mit wenig Geld aus. Also: mit jemandem gut auskommen = to get on well with someone."
+     },
+     {
+      "p": "dadurch",
+      "m": "as a result, because of this",
+      "n": "Points back to the previous sentence as the cause. Very common linking word in written German."
+     },
+     {
+      "p": "gelangen",
+      "m": "to get to, to reach",
+      "n": "More formal than kommen, takes sein in the perfect: Der Brief ist zu mir gelangt."
+     },
+     {
+      "p": "zusammenklumpen",
+      "m": "to clump together",
+      "n": "Separable: die Fäden klumpen zusammen. der Klumpen = lump."
+     },
+     {
+      "p": "Treibt der Wind …, können …",
+      "m": "If the wind drives …, … can …",
+      "n": "Conditional without wenn: the verb comes first. = Wenn der Wind die Ansammlungen ans Ufer treibt, … Common in formal and written German."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Durch Klimawandel gefördert",
+    "en": "Encouraged by climate change",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "[[Im Verlauf des Winters|0]] mischt das Wasser im See durch Abkühlung und unter dem Einfluss von Stürmen weiter in die Tiefe. Gelangen Burgunderblutalgen in Tiefen von über 90 Metern, werden die Zellen [[wegen dem starken Druck|1]] zerstört und [[sterben ab|2]]. In den letzten zwei Jahrzehnten [[traten|3]] aber immer häufiger milde Winter mit schwacher Tiefenmischung [[auf|3]], [[so dass jeweils|4]] viele Burgunderblutalgen den Winter überlebten und im Frühling bereits eine hohe Biomasse [[vorhanden war|5]].",
+    "en": "[[Over the course of the winter|0]], the water in the lake mixes further down into the depths through cooling and the influence of storms. If the algae get to depths of more than 90 metres, the cells are destroyed [[because of the strong pressure|1]] and [[die off|2]]. In the last two decades, however, mild winters with weak deep mixing have [[occurred|3]] more and more often, [[so that each time|4]] many algae survived the winter and there [[was|5]] already a high biomass [[present|5]] in spring.",
+    "hl": [
+     {
+      "p": "im Verlauf (+ Gen.)",
+      "m": "over the course of",
+      "n": "Im Verlauf des Tages, im Verlauf der Diskussion."
+     },
+     {
+      "p": "wegen dem / wegen des",
+      "m": "because of",
+      "n": "Textbook German uses the genitive: wegen des starken Drucks. Wegen + dative is common in speech, and here it even appears in an official text."
+     },
+     {
+      "p": "absterben",
+      "m": "to die off",
+      "n": "Used for cells, plants and organs, not for people. Separable: die Zellen sterben ab."
+     },
+     {
+      "p": "auftreten",
+      "m": "to occur, to appear",
+      "n": "Separable: traten … auf. Also: auf der Bühne auftreten = to perform on stage."
+     },
+     {
+      "p": "so dass … / jeweils",
+      "m": "so that … / each time, in each case",
+      "n": "so dass introduces a result clause (verb at the end). jeweils = each time or respectively."
+     },
+     {
+      "p": "vorhanden sein",
+      "m": "to be present, to exist, to be available",
+      "n": "Formal: Ist genug Material vorhanden? = Is there enough material?"
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Bedeutung für den Badebetrieb",
+    "en": "What this means for swimming",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "In einem schönen Sommer mit stabilem Wetter befinden sich die Burgunderblutalgen, [[wie bereits erwähnt|0]], in einer Tiefe von 10 bis 15 Metern und damit [[in sicherer Distanz zu|1]] Badegästen. [[Als Folge|2]] [[wechselhaften Wetters|3]] traten 2020 aber bereits im September erste Ansammlungen von Planktothrix rubescens an der Seeoberfläche auf – noch während der Badesaison.",
+    "en": "In a fine summer with stable weather, the algae are, [[as already mentioned|0]], at a depth of 10 to 15 metres and thus [[at a safe distance from|1]] swimmers. [[As a result of|2]] [[changeable weather|3]], however, the first clusters of Planktothrix rubescens appeared at the lake surface as early as September 2020 – still during the swimming season.",
+    "hl": [
+     {
+      "p": "wie bereits erwähnt",
+      "m": "as already mentioned",
+      "n": "Useful in your own writing too. Also: wie oben erwähnt = as mentioned above."
+     },
+     {
+      "p": "in sicherer Distanz zu",
+      "m": "at a safe distance from",
+      "n": "Also: in sicherem Abstand zu. zu takes the dative: zu Badegästen."
+     },
+     {
+      "p": "als Folge (+ Gen.)",
+      "m": "as a result of",
+      "n": "Formal. die Folge = consequence. Also: infolge des Wetters."
+     },
+     {
+      "p": "wechselhaftes Wetter",
+      "m": "changeable weather",
+      "n": "A standard phrase in weather reports. Genitive here because of als Folge: wechselhaften Wetters."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "[[Dank|0]] anhaltenden Schönwetterperioden im Spätsommer konnte in den letzten Jahren der Badebetrieb [[mehrfach|1]] um einige Wochen verlängert werden. Falls sich diese Tendenz fortsetzt, [[muss künftig vermehrt damit gerechnet werden|2]], dass sich das Auftreten der Burgunderblutalgen an der Seeoberfläche mit der [[ausklingenden|3]] Badesaison [[überschneidet|4]].",
+    "en": "[[Thanks to|0]] long spells of fine weather in late summer, the swimming season has [[several times|1]] been extended by a few weeks in recent years. If this trend continues, [[it will increasingly have to be expected|2]] that the appearance of the algae at the surface [[overlaps|4]] with the [[closing weeks|3]] of the swimming season.",
+    "hl": [
+     {
+      "p": "dank (+ Dat. / Gen.)",
+      "m": "thanks to",
+      "n": "Used for positive causes. Both cases are correct: dank anhaltenden Schönwetterperioden (dative plural here)."
+     },
+     {
+      "p": "mehrfach",
+      "m": "several times, repeatedly",
+      "n": "= mehrmals. Also 'multiple': eine mehrfache Mutter."
+     },
+     {
+      "p": "mit etwas rechnen",
+      "m": "to expect / reckon with something",
+      "n": "Here as an impersonal passive with future meaning: es muss damit gerechnet werden, dass … = one must expect that … The damit points ahead to the dass-clause."
+     },
+     {
+      "p": "ausklingen",
+      "m": "to draw to a close, to fade out",
+      "n": "Literally a sound dying away. Den Abend gemütlich ausklingen lassen = to round off the evening."
+     },
+     {
+      "p": "sich überschneiden",
+      "m": "to overlap",
+      "n": "Also for appointments: Die Termine überschneiden sich = the appointments clash."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Empfehlungen",
+    "en": "Recommendations",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "[[Zu einer Gefährdung von Mensch und Tier kann es kommen|0]], wenn grössere Mengen von Wasser mit einem hohen [[Gehalt an|1]] Cyanobakterien [[verschluckt|2]] werden. Bei Menschen mit empfindlicher Haut kann es auch bei Hautkontakt zu Irritationen kommen. Eine potentielle Gefahr ist gut erkennbar, weil das Wasser eine auffällige Verfärbung [[aufweist|3]]. [[Folgende Verhaltensregeln sollen beachtet werden|4]]:",
+    "en": "[[Humans and animals can be put at risk|0]] if large amounts of water with a high [[content of|1]] cyanobacteria are [[swallowed|2]]. In people with sensitive skin, skin contact can also cause irritation. A potential danger is easy to recognise, because the water [[shows|3]] a striking discolouration. [[The following rules of conduct should be observed|4]]:",
+    "hl": [
+     {
+      "p": "es kommt zu (+ Dat.)",
+      "m": "… happens / occurs / there is …",
+      "n": "Very common in news and official German: Es kam zu einem Unfall = there was an accident. The next sentence repeats it: kann es … zu Irritationen kommen."
+     },
+     {
+      "p": "der Gehalt an (+ Dat.)",
+      "m": "content of",
+      "n": "der Gehalt = content (Alkoholgehalt). Don't confuse with das Gehalt = salary."
+     },
+     {
+      "p": "verschlucken",
+      "m": "to swallow (by accident)",
+      "n": "schlucken = to swallow on purpose. sich verschlucken = to choke on something."
+     },
+     {
+      "p": "aufweisen",
+      "m": "to show, to have, to display",
+      "n": "Formal word for haben/zeigen: Das Wasser weist eine Verfärbung auf."
+     },
+     {
+      "p": "Regeln beachten",
+      "m": "to observe / follow rules",
+      "n": "Passive with sollen: sollen beachtet werden = should be followed. die Verhaltensregel = rule of conduct."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Rötlich gefärbte Wasserflächen mit [[Schlieren|0]] oder Flocken [[meiden|1]].",
+    "en": "– [[Avoid|1]] reddish areas of water with [[streaks|0]] or flakes.",
+    "hl": [
+     {
+      "p": "die Schliere",
+      "m": "streak, smear",
+      "n": "Usually plural: Schlieren auf dem Fenster = streaks on the window."
+     },
+     {
+      "p": "meiden",
+      "m": "to avoid (staying away from)",
+      "n": "Instructions in leaflets often use the bare infinitive at the end, like a recipe: … meiden. = Avoid …"
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Personen mit empfindlicher Haut ([[dazu zählen|0]] auch Kleinkinder) sollen das Baden im See auf Bereiche mit klarem Wasser [[beschränken|1]].",
+    "en": "– People with sensitive skin ([[this includes|0]] young children) should [[limit|1]] swimming in the lake to areas with clear water.",
+    "hl": [
+     {
+      "p": "dazu zählen",
+      "m": "this includes, among these are",
+      "n": "zählen zu = to be counted among. Er zählt zu den besten Spielern."
+     },
+     {
+      "p": "etwas auf etwas beschränken",
+      "m": "to limit / restrict something to something",
+      "n": "auf + accusative: das Baden auf Bereiche mit klarem Wasser beschränken."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– [[Verschlucken|0]] von Wasser vermeiden.",
+    "en": "– Avoid [[swallowing|0]] water.",
+    "hl": [
+     {
+      "p": "das Verschlucken",
+      "m": "swallowing",
+      "n": "A verb turned into a noun: das + infinitive, written with a capital letter. das Baden, das Spielen, das Trainieren work the same way."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Nach dem Baden gut duschen und [[gründlich abtrocknen|0]].",
+    "en": "– Shower well after swimming and [[dry yourself thoroughly|0]].",
+    "hl": [
+     {
+      "p": "sich gründlich abtrocknen",
+      "m": "to dry oneself thoroughly",
+      "n": "gründlich = thorough(ly). Separable: Ich trockne mich ab."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Spielen und Trainieren mit Hunden an Gewässern auf [[dafür geeignete|0]] Uferbereiche mit klarem, [[farblich unauffälligem|1]] Wasser beschränken.",
+    "en": "– Limit playing and training with dogs at the water to shore areas [[suitable for this|0]], with clear water [[of normal colour|1]].",
+    "hl": [
+     {
+      "p": "dafür geeignet",
+      "m": "suitable for it / for this",
+      "n": "geeignet für = suitable for. dafür points back to playing and training."
+     },
+     {
+      "p": "farblich unauffällig",
+      "m": "normal-looking in colour",
+      "n": "Literally 'inconspicuous in colour'. auffällig (striking) appears several times in this text, and unauffällig is its opposite."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Hunde [[nicht|2]] gefärbtes Wasser [[trinken lassen|2]] und bei Kontakt [[Fell auswaschen|0]], da Aufnahme von Cyanobakterien durch [[Fell ablecken|1]] möglich ist.",
+    "en": "– [[Don't let|2]] dogs drink discoloured water, and after contact [[wash out their fur|0]], since they can take in cyanobacteria by [[licking their fur|1]].",
+    "hl": [
+     {
+      "p": "das Fell auswaschen",
+      "m": "to wash out the fur",
+      "n": "das Fell = an animal's coat. Separable: Waschen Sie das Fell aus."
+     },
+     {
+      "p": "(das) Fell ablecken",
+      "m": "licking (the) fur",
+      "n": "lecken = to lick. A verb phrase used like a noun: durch Fell ablecken = by licking the fur."
+     },
+     {
+      "p": "jemanden etwas tun lassen",
+      "m": "to let someone do something",
+      "n": "Watch the word order: Hunde nicht gefärbtes Wasser trinken lassen means 'don't let dogs drink discoloured water'. It could also be misread as 'let dogs drink non-coloured water'. Context decides."
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Abb. 1: Oberflächenfilm am Ufer des Zürichsees. Foto: Thomas Posch, Universität Zürich",
+    "en": "Fig. 1: Surface film on the shore of Lake Zurich. Photo: Thomas Posch, University of Zurich",
+    "hl": []
+   },
+   {
+    "k": "cap",
+    "de": "Abb. 2: Ansammlung von Burgunderblutalgen zwischen Booten, vermischt mit Wasserpflanzen, Zürichsee, 11.9.2020",
+    "en": "Fig. 2: Cluster of Burgundy blood algae between boats, mixed with water plants, Lake Zurich, 11 Sept 2020",
+    "hl": []
+   }
+  ]
+ }
 ]
