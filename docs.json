@@ -610,5 +610,1927 @@
     "hl": []
    }
   ]
+ },
+ {
+  "id": "pro-juventute-elternbrief-09",
+  "title": "Ihr Kind im neunten Lebensmonat",
+  "titleEn": "Your child in the ninth month of life",
+  "source": "Pro Juventute Elternbriefe, no. 9 (transcription; pages 10, 12, 17 and 21 missing)",
+  "date": "Elternbrief 09",
+  "added": "2026-12-30",
+  "level": "B2",
+  "kind": "Parents' letter",
+  "summary": "A Swiss advice letter for parents of a baby in the ninth month: crawling and independence, when and how to say no, staying patient, caring for a sick child, sun protection and pets.",
+  "notes": [
+   {
+    "t": "The child is es",
+    "d": "Das Kind is neuter, so the whole letter calls the child es, ihm and sein: Nehmen Sie es in den Arm, zeigen Sie ihm … The English here uses 'they' and 'them'. Watch out for sentences where es means the child and not 'it'."
+   },
+   {
+    "t": "Swiss words",
+    "d": "Several words mark this as a Swiss text: repetieren (wiederholen), es tönt (es klingt), das Gestell (das Regal), der Schoppen (das Fläschchen), beiziehen (hinzuziehen), vergessen gehen (vergessen werden), Gugus-dada (Kuckuck). As always in Switzerland, ss replaces ß: gross, Füsse, schliesslich."
+   },
+   {
+    "t": "Polite instructions with Sie",
+    "d": "Advice to parents uses the formal imperative, verb first and then Sie: Greifen Sie nicht ein, Lassen Sie Ihr Kind gewähren. Separable prefixes go to the end: Nehmen Sie die Aktivitäten langsam wieder auf."
+   },
+   {
+    "t": "Verbs turned into nouns",
+    "d": "Written German loves them: das Gewährenlassen, das Neinsagen, das Mittunwollen, das Getragenwerden, das Wegkrabbeln und Zurückkommen. They are always neuter and capitalised, and in English usually become an -ing form."
+   },
+   {
+    "t": "Im neunten Lebensmonat = eight months old",
+    "d": "The title says ninth month of life, the text says acht Monate alt. Both are right: like the first year of life, the ninth month begins once eight months are complete."
+   }
+  ],
+  "paras": [
+   {
+    "k": "meta",
+    "de": "Pro Juventute Elternbriefe 09\nIhr Kind im neunten Lebensmonat",
+    "en": "Pro Juventute parents' letters 09\nYour child in the ninth month of life",
+    "hl": []
+   },
+   {
+    "k": "h",
+    "de": "Liebe Eltern",
+    "en": "Dear parents",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "[[Einen grossen Teil|0]] dieses Briefes widmen wir einem Thema, das für Sie zunehmend [[an Bedeutung gewinnt|1]] und Sie im Zusammenleben mit Ihrem Kind ständig begleiten und zu neuen Überlegungen herausfordern wird. Es geht dabei um Selbstständigkeit, um Behütung, ums [[Gewährenlassen|2]] und um das Setzen von Grenzen. Ihnen als Eltern stellt sich dabei die Aufgabe, immer wieder neu [[einen Mittelweg|3]] zwischen den eigenen Bedürfnissen und denen des Kindes zu finden. Bereits mit der Geburt nimmt die Selbstständigkeit des Menschen ihren Anfang. Ihr Kind ist zwar noch viele Jahre [[auf Ihre Fürsorge angewiesen|4]] – aber es ist gut, [[sich immer wieder zu vergegenwärtigen|5]], dass es von Beginn seines Lebens an seinen eigenen Charakter, sein Temperament, seinen Willen und seine ganz persönlichen Bedürfnisse hat.",
+    "en": "We devote [[a large part of|0]] this letter to a topic that will [[become more and more important|1]] to you, constantly accompany you in life with your child and challenge you to think things through afresh. It is about independence, about protection, about [[letting children do as they like|2]] and about setting limits. As parents, you face the task of finding, again and again, [[a middle way|3]] between your own needs and those of your child. A person's independence begins at birth. It is true that your child will [[depend on|4]] your care for many years yet – but it is good to [[keep reminding yourself|5]] that from the very start of life they have their own character, their temperament, their will and their very personal needs.",
+    "hl": [
+     {
+      "p": "ein grosser Teil (+ Gen.)",
+      "m": "a large part of",
+      "n": "Accusative at the start of the sentence: the object comes first, then the verb widmen, then the subject wir. The dative einem Thema shows what the part is devoted to."
+     },
+     {
+      "p": "an Bedeutung gewinnen",
+      "m": "to become more important",
+      "n": "gewinnen an + dative = to gain in. Also: an Einfluss gewinnen, an Tempo gewinnen. Opposite: an Bedeutung verlieren."
+     },
+     {
+      "p": "jemanden gewähren lassen",
+      "m": "to let someone do as they like",
+      "n": "Here turned into a noun: das Gewährenlassen. A key word in this letter, and the opposite of Grenzen setzen."
+     },
+     {
+      "p": "der Mittelweg",
+      "m": "middle way, compromise",
+      "n": "einen Mittelweg finden zwischen + dative. The dative continues in denen des Kindes = those of the child."
+     },
+     {
+      "p": "auf etwas angewiesen sein",
+      "m": "to depend on, to need",
+      "n": "auf + accusative. Ich bin auf dein Auto angewiesen = I can't manage without your car."
+     },
+     {
+      "p": "sich etwas vergegenwärtigen",
+      "m": "to bring to mind, to be aware of",
+      "n": "Formal. sich is dative here: Ich vergegenwärtige mir die Lage. From gegenwärtig = present."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Immer auf Entdeckungsreise",
+    "en": "Always on a voyage of discovery",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Ihr Kind ist jetzt acht Monate alt, und es ist spannend, aber auch aufregend und anstrengend, es auf seinem Weg zu begleiten. Eine Art von zweiter [[Abnabelung|0]] findet statt: Ihr Kind ernährt sich nicht mehr [[ausschliesslich|1]] an der Mutterbrust oder aus der Flasche, und es ist – wenn auch noch [[in bescheidenem Masse|2]] – fähig, sich durch Drehen, Robben oder Krabbeln dorthin zu begeben, wohin es selber will. Sein Bewegungs- und sein [[Erforschungsdrang|3]] sind riesig. Dieser wird es [[früher oder später|4]] zu neuen Herausforderungen ermutigen, zum Beispiel, [[sich an Möbeln hochzuziehen|5]] oder auf Treppenstufen zu kriechen. Das sind wichtige Entwicklungsschritte. Manches gerät dabei in Unordnung, und hin und wieder werden die Eltern bei besonders gewagten Unternehmungen ein wenig Angst verspüren. Mit Pro Juventute Elternbrief 7 konnten Sie sich bereits auf die bevorstehende aufregende Krabbelzeit vorbereiten. Falls Sie inzwischen zu «sprungbereiten» Eltern eines neugierigen Krabbelkindes geworden sind, [[lohnt es sich|6]] bestimmt, die dort enthaltene «Krabbel-Lektion» für Mütter und Väter zu repetieren.",
+    "en": "Your child is now eight months old, and it is exciting, but also nerve-racking and exhausting, to accompany them on their way. A kind of second [[cutting of the cord|0]] is taking place: your child no longer feeds [[exclusively|1]] at the breast or from the bottle, and is able – even if only [[to a modest extent|2]] so far – to get to wherever they want to go by rolling, wriggling or crawling. Their urge to move and [[to explore|3]] is enormous. [[Sooner or later|4]] it will encourage them to take on new challenges, for example [[pulling themselves up|5]] on furniture or crawling up stairs. These are important steps in development. Some things get into a mess along the way, and now and then parents will feel a little afraid at particularly daring ventures. With Pro Juventute parents' letter 7 you were already able to prepare for the exciting crawling stage ahead. If you have since become the parents, always “ready to leap”, of a curious crawler, it is certainly [[worth|6]] going over the “crawling lesson” for mothers and fathers in it once more.",
+    "hl": [
+     {
+      "p": "die Abnabelung",
+      "m": "cutting the cord, becoming independent",
+      "n": "From der Nabel (navel). Literally the cutting of the umbilical cord, often used figuratively: sich von den Eltern abnabeln."
+     },
+     {
+      "p": "ausschliesslich",
+      "m": "exclusively, only",
+      "n": "In Germany: ausschließlich. A formal word for nur."
+     },
+     {
+      "p": "in bescheidenem Masse",
+      "m": "to a modest extent",
+      "n": "das Mass (in Germany: Maß) = measure, extent. The -e is an old dative ending that survives in fixed phrases: in hohem Masse, nach Hause."
+     },
+     {
+      "p": "der Drang",
+      "m": "urge, drive",
+      "n": "Makes many compounds: Bewegungsdrang, Tatendrang, Freiheitsdrang. The hyphen in Bewegungs- und sein Erforschungsdrang stands for the shared second half."
+     },
+     {
+      "p": "früher oder später",
+      "m": "sooner or later",
+      "n": "German says it the other way round: earlier or later."
+     },
+     {
+      "p": "sich an etwas hochziehen",
+      "m": "to pull oneself up on something",
+      "n": "Separable, so zu goes in the middle: hochzuziehen. an + dative for what you hold on to."
+     },
+     {
+      "p": "es lohnt sich (, … zu …)",
+      "m": "it is worth (doing)",
+      "n": "Es lohnt sich, früh aufzustehen. Note repetieren at the end of this sentence: in Switzerland it simply means to go over something again (in Germany: wiederholen)."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Vieles, was uns Erwachsenen [[gar nicht auffällt|0]], was [[für uns selbstverständlich ist|1]], zieht [[unwiderstehlich|2]] den Blick des Kindes auf sich: eine Brille, die Fernbedienung des Fernsehapparates, der Schlüsselbund. [[Was erreichbar ist|3]], wird gepackt, in den Mund gesteckt, auf den Boden geworfen, betastet, betrachtet. [[Vermutlich|4]] werden Sie daran nicht immer nur Freude haben.",
+    "en": "Many things that we adults [[don't even notice|0]], that we [[take for granted|1]], [[irresistibly|2]] draw the child's eye: a pair of glasses, the TV remote control, the bunch of keys. [[Whatever is within reach|3]] gets grabbed, put in the mouth, thrown on the floor, felt and examined. You [[probably|4]] won't always be delighted by this.",
+    "hl": [
+     {
+      "p": "jemandem auffallen",
+      "m": "to strike someone, to be noticed by someone",
+      "n": "The thing noticed is the subject, the person is dative: Das fällt mir nicht auf = I don't notice it."
+     },
+     {
+      "p": "selbstverständlich",
+      "m": "obvious, taken for granted",
+      "n": "Das ist für mich selbstverständlich = I take that for granted. As a reply, Selbstverständlich! means 'Of course!'"
+     },
+     {
+      "p": "unwiderstehlich",
+      "m": "irresistible, irresistibly",
+      "n": "From widerstehen (+ dative) = to resist. Adverbs look the same as adjectives in German."
+     },
+     {
+      "p": "was …, wird …",
+      "m": "whatever …, gets …",
+      "n": "was as a relative pronoun without a noun: Was fertig ist, wird verkauft. The passive then lists seven actions in a row with a single wird."
+     },
+     {
+      "p": "vermutlich",
+      "m": "probably, presumably",
+      "n": "From vermuten = to suspect, to assume. A little more tentative than wahrscheinlich."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Oft [[braucht es|0]] viel Geduld, [[Einfühlungsvermögen|1]] und Gelassenheit, um Verständnis für die Unternehmungen Ihres Kindes [[aufzubringen|2]], und dies [[immer wieder von neuem|3]]. Ihr Kind will Sie damit aber nicht herausfordern [[oder gar|4]] ärgern, sondern lernt durch Entdecken und wiederholtes Ausprobieren ganz viel, denn für Kinder ist das Spiel der Weg zur eigenen Persönlichkeit und zur Erkenntnis der Welt, in der sie leben.",
+    "en": "It often [[takes|0]] a lot of patience, [[empathy|1]] and calm to [[muster|2]] understanding for what your child gets up to, and to do so [[over and over again|3]]. But your child isn't trying to provoke you with it, [[let alone|4]] annoy you; they are learning a great deal by discovering and trying things out repeatedly, because for children play is the way to their own personality and to an understanding of the world they live in.",
+    "hl": [
+     {
+      "p": "es braucht (+ Akk.)",
+      "m": "it takes, … is needed",
+      "n": "Especially common in Switzerland and southern Germany. Elsewhere: man braucht viel Geduld."
+     },
+     {
+      "p": "das Einfühlungsvermögen",
+      "m": "empathy",
+      "n": "sich einfühlen (in) = to put oneself in someone's place, das Vermögen = ability (and also: fortune, wealth)."
+     },
+     {
+      "p": "aufbringen",
+      "m": "to muster, to summon up",
+      "n": "Geduld, Mut, Verständnis or Geld aufbringen. It comes back later in this letter with Geduld."
+     },
+     {
+      "p": "von neuem",
+      "m": "again, afresh",
+      "n": "immer wieder von neuem is an emphatic 'over and over again'."
+     },
+     {
+      "p": "oder gar",
+      "m": "or even, let alone",
+      "n": "gar here strengthens the second option. Don't confuse it with gar nicht = not at all."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Selbstständigkeit und Angst vor Trennung",
+    "en": "Independence and fear of separation",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Jedes Kind trägt den Drang nach Selbstständigkeit in sich. Die Fähigkeit, sich selber [[fortzubewegen|0]], ist ein wichtiger Schritt auf diesem Weg. [[Gross ist aber auch|1]] das Bedürfnis, durch die Anwesenheit der Eltern Sicherheit zu spüren. Wenn das Kind auf seinen Entdeckungsreisen eine bestimmte Distanz zu Mutter oder Vater erreicht hat, [[kehrt es um|2]] und sucht von selbst wieder deren Nähe und [[Geborgenheit|3]]. Nehmen Sie es dann in den Arm und lassen Sie es erleben, dass Sie da sind und sich an ihm und seinen wichtigen und mutigen Taten freuen. Dieses Wegkrabbeln und Zurückkommen ist ein wunderbares Spiel, um das gegenseitige Vertrauen wahrzunehmen und zu bekräftigen. Manchmal ist die [[Trennungsangst|4]] des Kindes [[mühsam|5]] für Eltern, denn es gibt Kinder, die sofort mit Weinen reagieren, wenn sie Mutter oder Vater nicht mehr sehen.",
+    "en": "Every child has the urge for independence within. The ability to [[move around|0]] by themselves is an important step along this path. But [[great, too, is|1]] the need to feel safe through the presence of their parents. When the child has reached a certain distance from mother or father on their voyages of discovery, they [[turn round|2]] and, of their own accord, seek their closeness and [[security|3]] again. When that happens, take them in your arms and let them feel that you are there and that you are delighted with them and their important, brave deeds. This crawling away and coming back is a wonderful game for experiencing and strengthening mutual trust. Sometimes the child's [[separation anxiety|4]] is [[tiring|5]] for parents, because there are children who react by crying at once when they can no longer see their mother or father.",
+    "hl": [
+     {
+      "p": "sich fortbewegen",
+      "m": "to move (along), to get around",
+      "n": "fort = away, onward. sich bewegen is just to move, sich fortbewegen is to get from one place to another."
+     },
+     {
+      "p": "Gross ist …",
+      "m": "great is …",
+      "n": "The adjective comes first for emphasis, so the subject (das Bedürfnis) moves behind the verb. Typical of polished written German."
+     },
+     {
+      "p": "umkehren",
+      "m": "to turn round, to turn back",
+      "n": "Separable: es kehrt um. Perfect with sein: Wir sind umgekehrt."
+     },
+     {
+      "p": "die Geborgenheit",
+      "m": "feeling of safety and warmth",
+      "n": "A famously hard word to translate: being safe, warm and loved all at once. Adjective: geborgen."
+     },
+     {
+      "p": "die Trennungsangst",
+      "m": "separation anxiety",
+      "n": "die Trennung (separation) + die Angst. The heading says the same with a preposition: Angst vor Trennung (vor + dative)."
+     },
+     {
+      "p": "mühsam",
+      "m": "tiring, laborious",
+      "n": "From die Mühe = effort, trouble. In Switzerland it is also an everyday word for 'annoying'."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "«Gugus, dada» – oder die Fähigkeit, sich zu erinnern",
+    "en": "“Peekaboo” – or the ability to remember",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Unter den vielen Spielen zwischen Eltern und Kind ist das «Gugus-dada»-Spiel [[ein Renner|0]]. Gespannt und mit grosser Erwartung [[schaut Ihnen das Kind zu|1]], wenn Sie Ihr Gesicht hinter einem Tuch [[verbergen|2]]. Welche Freude, wenn Sie das Tuch wegziehen und dadurch wieder sichtbar werden. Mutter, Vater waren verschwunden, jetzt sind sie wieder da. «Gugus-dada»-Spiele gibt es in unzähligen Variationen, und kleine Kinder wiederholen sie immer wieder mit grosser Begeisterung. Möglich wird dieses Spiel, weil das Kind nun ein [[Erinnerungsvermögen|3]] entwickelt. Bis zum Alter von etwa acht Monaten war ein Gegenstand, [[sobald|4]] er aus dem kindlichen Blickfeld verschwunden war, für das Kind nicht mehr existent. Langsam merkt es, dass Dinge noch da sein können, auch wenn es sie nicht sieht. Es beobachtet genau, wohin ein wegrollender Ball verschwindet, und [[gibt zu erkennen|5]], dass es ihn wiederhaben möchte. Es lässt sogar selbst Plüschtierchen verschwinden und anschliessend wieder sichtbar werden.",
+    "en": "Among the many games between parents and children, “peekaboo” is [[a big hit|0]]. Excited and full of expectation, the child [[watches|1]] you as you [[hide|2]] your face behind a cloth. What joy when you pull the cloth away and so become visible again! Mum or Dad had disappeared, and now they are back. There are countless variations of peekaboo, and small children repeat them again and again with great enthusiasm. The game becomes possible because the child is now developing a [[memory|3]]. Until the age of about eight months, an object no longer existed for the child [[as soon as|4]] it had disappeared from their field of vision. Slowly they realise that things can still be there even when they can't see them. They watch closely where a ball disappears to as it rolls away, and [[make it clear|5]] that they would like to have it back. They even make soft toys disappear themselves and then become visible again.",
+    "hl": [
+     {
+      "p": "der Renner",
+      "m": "big hit, bestseller",
+      "n": "Colloquial. From rennen (to run): something that 'runs' well. Dieses Buch ist ein Renner."
+     },
+     {
+      "p": "jemandem zuschauen",
+      "m": "to watch someone",
+      "n": "Separable, with the dative: Ich schaue dir zu. Gugus (or Gugus-dada) is Swiss for peekaboo; in Germany you'd say Kuckuck."
+     },
+     {
+      "p": "verbergen",
+      "m": "to hide, to conceal",
+      "n": "More elevated than verstecken. verbirgt, verbarg, verborgen. hinter einem Tuch is dative: it says where."
+     },
+     {
+      "p": "das Erinnerungsvermögen",
+      "m": "(power of) memory",
+      "n": "Built like Einfühlungsvermögen: -vermögen = the ability to do something."
+     },
+     {
+      "p": "sobald",
+      "m": "as soon as",
+      "n": "Sends the verb to the end: sobald er verschwunden war. One word, unlike so bald (so soon)."
+     },
+     {
+      "p": "zu erkennen geben",
+      "m": "to make clear, to show",
+      "n": "Fixed phrase: Er gab zu erkennen, dass er gehen wollte."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Selbstständigkeit fördert das Selbstvertrauen",
+    "en": "Independence builds self-confidence",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Wir haben in den ersten Briefen immer wieder auf die Bedeutung [[einer innigen Beziehung|0]] zwischen Eltern und Kind [[hingewiesen|1]]. «Selbstständigkeit» [[steht dazu nicht im Widerspruch|2]]. [[So wie|3]] Sie Ihrem Kind immer und immer wieder zeigen, wie sehr Sie es lieben, so wichtig ist es, dass Sie es in seiner Entwicklung zur Selbstständigkeit unterstützen. Das heisst, dass Sie nicht alles [[aus dem Weg räumen|4]] müssen, was für Ihr Kind unangenehm sein könnte: Das Herunterkollern von einer am Boden liegenden Matratze bewirkt vielleicht Erstaunen und Erschrecken, dabei verletzen kann sich das Kind aber nicht.",
+    "en": "In the first letters we [[pointed out|1]] again and again how important [[a close relationship|0]] between parents and child is. “Independence” does not [[contradict|2]] this. [[Just as|3]] you show your child over and over how much you love them, it is just as important that you support them as they develop towards independence. That means you don't have to [[clear|4]] everything [[out of the way|4]] that might be unpleasant for your child: tumbling off a mattress lying on the floor may cause astonishment and a fright, but the child can't get hurt.",
+    "hl": [
+     {
+      "p": "innig",
+      "m": "close, heartfelt, intimate",
+      "n": "For deep, warm feelings: eine innige Umarmung, eine innige Freundschaft."
+     },
+     {
+      "p": "auf etwas hinweisen",
+      "m": "to point something out",
+      "n": "auf + accusative. The perfect frames the whole sentence: Wir haben … hingewiesen. Noun: der Hinweis."
+     },
+     {
+      "p": "im Widerspruch stehen zu",
+      "m": "to contradict",
+      "n": "zu + dative, here folded into dazu. der Widerspruch = contradiction."
+     },
+     {
+      "p": "so wie …, so …",
+      "m": "just as …, so …",
+      "n": "Sets up a comparison between two halves. Here the second half begins with so wichtig ist es."
+     },
+     {
+      "p": "etwas aus dem Weg räumen",
+      "m": "to clear something out of the way",
+      "n": "Works literally and figuratively: Hindernisse aus dem Weg räumen."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "[[Greifen Sie nicht vorschnell ein|0]], sondern ermöglichen Sie ihm, eigene Erfahrungen zu machen. [[Das gilt|1]] [[sowohl|2]] für den Zitronenschnitz, den es unbedingt in den Mund stecken will, [[als auch|2]] für ein festgeklemmtes Spielzeug, das es aus einer Schublade zu ziehen versucht. Lassen Sie Ihr Kind gewähren, auch wenn Sie wissen, dass Zitronen sauer schmecken oder wie sich die Schublade am besten öffnen lässt. Natürlich darf Ihrem Kind keine wirkliche Gefahr drohen; es gibt Erfahrungen, die man ihm [[ersparen|3]] muss. Eine vernünftige Grenze zu finden, ist hin und wieder schwierig. Übergrosse Ängstlichkeit der Eltern aber kann [[sich hemmend auf|4]] die Entwicklung des Selbstvertrauens [[auswirken|4]]. [[Aus eigener Kraft|5]] und durch eigene Anstrengung Schwierigkeiten zu überwinden, stärkt das Selbstvertrauen. Vertrauen Sie Ihrem Kind, dass es das, was es [[sich vorgenommen|6]] hat, auch alleine schafft. Sie werden staunen, wie viel Kraft und Beharrlichkeit Kinder entwickeln können. Die beste Unterstützung und Hilfe ist, wenn Sie Geduld haben und dem Kind Zeit lassen für sein Vorhaben.",
+    "en": "Don't [[step in|0]] too hastily, but let them have their own experiences. That [[applies to|1]] the slice of lemon they absolutely want to put in their mouth [[as well as|2]] to a jammed toy they are trying to pull out of a drawer. Let your child carry on, even if you know that lemons taste sour or how the drawer is best opened. Of course, your child must not be in any real danger; there are experiences they have to be [[spared|3]]. Finding a sensible limit is difficult now and then. But too much anxiety on the parents' part can [[have an inhibiting effect on|4]] the development of self-confidence. Overcoming difficulties [[by their own strength|5]] and their own effort builds self-confidence. Trust your child to manage, all alone, what they have [[set out to do|6]]. You will be amazed how much strength and persistence children can develop. The best support and help is for you to be patient and give the child time for their project.",
+    "hl": [
+     {
+      "p": "eingreifen",
+      "m": "to step in, to intervene",
+      "n": "Separable: Die Polizei griff ein. vorschnell = too hasty, rash."
+     },
+     {
+      "p": "gelten für",
+      "m": "to apply to, to go for",
+      "n": "Das gilt auch für dich = that goes for you too. gilt, galt, gegolten."
+     },
+     {
+      "p": "sowohl … als auch …",
+      "m": "both … and …, as well as",
+      "n": "A very common written pair: sowohl im Sommer als auch im Winter."
+     },
+     {
+      "p": "jemandem etwas ersparen",
+      "m": "to spare someone something",
+      "n": "Dative person, accusative thing: Das hättest du mir ersparen können."
+     },
+     {
+      "p": "sich auswirken auf (+ Akk.)",
+      "m": "to have an effect on",
+      "n": "Separable and reflexive. hemmend is a present participle used as an adverb: 'in an inhibiting way'."
+     },
+     {
+      "p": "aus eigener Kraft",
+      "m": "by one's own strength",
+      "n": "Fixed phrase without an article: Sie hat es aus eigener Kraft geschafft."
+     },
+     {
+      "p": "sich etwas vornehmen",
+      "m": "to set out to do, to resolve",
+      "n": "Dative sich: Ich habe mir viel vorgenommen = I've planned to do a lot."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Erlauben und Verbieten",
+    "en": "Allowing and forbidding",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Jetzt, da Ihr Kind sich selbstständig fortzubewegen lernt und Ihnen manchmal schon [[entwischt|0]], [[taucht die Frage auf|1]], was Sie ihm erlauben, was Sie verbieten wollen und vor allem – wie Sie das am besten machen. Vielleicht haben Sie kürzlich eine neue Stereoanlage gekauft und [[stellen nun fest|2]], dass sich Ihr Kind ebenso sehr dafür interessiert wie Sie – und dies mit ausgeprägter [[Hartnäckigkeit|3]]. Oder Sie kommen müde von der Arbeit nach Hause, das Essen ist angebrannt, ein unangenehmer Telefonanruf belastet Sie zusätzlich. Ihre Geduld wird [[auf eine harte Probe gestellt|4]], wenn Ihr Kind in dieser Situation den Blumentopf untersucht und ausleert oder intensiv erprobt, [[wie es tönt|5]], wenn man mit einem Pfannendeckel auf den Steinboden schlägt.",
+    "en": "Now that your child is learning to move around independently and sometimes already [[gives you the slip|0]], the question [[arises|1]] of what you want to allow them, what you want to forbid and, above all, how best to go about it. Perhaps you recently bought a new stereo system and now [[notice|2]] that your child is just as interested in it as you are – and with marked [[persistence|3]]. Or you come home tired from work, the dinner is burnt, and an unpleasant phone call weighs on you as well. Your patience is [[put to a severe test|4]] when, in this situation, your child inspects and empties the flowerpot or tries out intensively [[what it sounds like|5]] when you bang a pan lid on the stone floor.",
+    "hl": [
+     {
+      "p": "jemandem entwischen",
+      "m": "to slip away from someone",
+      "n": "Perfect with sein: Die Katze ist mir entwischt. ent- often means 'away': entkommen, entlaufen."
+     },
+     {
+      "p": "auftauchen",
+      "m": "to come up, to appear",
+      "n": "Literally to surface from under water. Questions, problems and lost keys can all auftauchen."
+     },
+     {
+      "p": "feststellen",
+      "m": "to notice, to realise, to establish",
+      "n": "Separable: Ich stelle fest, dass … Very common in written German."
+     },
+     {
+      "p": "die Hartnäckigkeit",
+      "m": "persistence, stubbornness",
+      "n": "From hartnäckig, literally 'hard-necked'. Can be praise or criticism."
+     },
+     {
+      "p": "auf die Probe stellen",
+      "m": "to put to the test",
+      "n": "Fixed phrase. eine harte Probe makes it a severe test."
+     },
+     {
+      "p": "tönen",
+      "m": "to sound",
+      "n": "Swiss usage. In Germany: wie es klingt / wie es sich anhört."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Viel Raum gewähren",
+    "en": "Giving plenty of room",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "[[Gewisse|0]] Verhaltensweisen kleiner Kinder sind für Erwachsene schwierig zu verstehen: Wir werfen keine Gegenstände auf den Boden, [[patschen nicht im Essen herum|1]], schlagen keine Becher auf den Tisch. Für kleine Kinder sind dies jedoch keine sinnlosen Handlungen, sie sind [[wesentlich für|2]] ihre Entwicklung. Spielerisch machen sie dabei mit den Ohren, den Augen, dem Mund, den Händen, den Füssen – [[ja dem ganzen Körper|3]] vielfältige sinnliche Erfahrungen. Diese [[verhelfen dazu|4]], sich selbst und die eigenen Möglichkeiten zu entdecken, auszuprobieren, wie die Umwelt darauf reagiert, und zum Beispiel ein Gefühl für Töne und Klänge, die [[Beschaffenheit|5]] von Materialien, Formen, Raum, Distanz und Schwerkraft zu entwickeln. Spielmöglichkeiten im Alltag bieten also ganz viel Gelegenheit, fürs Leben zu lernen. Daher sollte Kindern möglichst viel Raum für Bewegung, Erkundungen und Entdeckungen gewährt werden.",
+    "en": "Adults find [[certain|0]] kinds of behaviour in small children hard to understand: we don't throw things on the floor, [[splash about|1]] in our food or bang cups on the table. For small children, however, these are not pointless actions; they are [[essential to|2]] their development. Playfully, they gain a wide range of sensory experiences with their ears, eyes, mouth, hands, feet – [[indeed|3]] with their whole body. These [[help|4]] them to discover themselves and their own possibilities, to try out how the world around them reacts and, for example, to develop a feeling for sounds and tones, for the [[texture|5]] of materials, for shapes, space, distance and gravity. So opportunities to play in everyday life offer plenty of chances to learn for life. That is why children should be given as much room as possible for movement, exploration and discovery.",
+    "hl": [
+     {
+      "p": "gewisse",
+      "m": "certain",
+      "n": "A false friend of sorts: gewiss = certain (some), and also 'certainly'. bestimmte works the same way."
+     },
+     {
+      "p": "herumpatschen",
+      "m": "to splash / slap about",
+      "n": "herum- adds 'around, about' with no clear aim: herumlaufen, herumspielen. im Essen is dative."
+     },
+     {
+      "p": "wesentlich",
+      "m": "essential, fundamental",
+      "n": "das Wesentliche = the essential part. Before a comparative it means 'considerably': wesentlich besser."
+     },
+     {
+      "p": "ja (Steigerung)",
+      "m": "indeed, in fact even",
+      "n": "ja in mid-sentence steps up a list: Hunderte, ja Tausende."
+     },
+     {
+      "p": "jemandem zu etwas verhelfen",
+      "m": "to help someone to (get) something",
+      "n": "dazu points ahead to the zu-infinitives: zu entdecken, auszuprobieren, zu entwickeln."
+     },
+     {
+      "p": "die Beschaffenheit",
+      "m": "texture, nature, consistency",
+      "n": "What something is like physically: die Beschaffenheit des Bodens."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Kinder wollen [[an allem|0]], was die Eltern tun, [[teilhaben|0]]. So [[übt|2]] zum Beispiel die Wäsche, die Sie [[gerade zum Zusammenlegen sind|1]], eine unbeschreiblich starke [[Anziehungskraft auf Ihr Kind aus|2]]. Falls sich der Wäschestapel [[in Kinderreichweite|3]] befindet, ist das natürlich ausgesprochen verlockend … Ein Kleidungsstück wird am Zipfel gepackt, und hoppla – schon [[fällt|4]] der sorgfältig aufgebaute Wäscheturm [[in sich zusammen|4]].",
+    "en": "Children want to [[have a share in|0]] everything their parents do. For example, the laundry you are [[just in the middle of folding|1]] [[holds|2]] an indescribably strong [[attraction|2]] for your child. If the pile of laundry happens to be [[within a child's reach|3]], that is of course extremely tempting … A piece of clothing is grabbed by the corner, and whoops – the carefully built tower of laundry [[collapses|4]].",
+    "hl": [
+     {
+      "p": "teilhaben an (+ Dat.)",
+      "m": "to share in, to take part in",
+      "n": "Separable: Sie hat an unserem Leben teil. Noun: die Teilhabe."
+     },
+     {
+      "p": "(gerade) am / beim … sein",
+      "m": "to be in the middle of doing",
+      "n": "The printed wording (zum Zusammenlegen sind) looks like a slip. The usual form is am or beim Zusammenlegen sind."
+     },
+     {
+      "p": "eine Anziehungskraft ausüben auf",
+      "m": "to hold an attraction for",
+      "n": "Separable ausüben, stretched over the whole sentence: übt … aus. auf + accusative."
+     },
+     {
+      "p": "die Reichweite",
+      "m": "reach, range",
+      "n": "in Reichweite, ausser Reichweite. You'll see it on medicine boxes: Ausserhalb der Reichweite von Kindern aufbewahren."
+     },
+     {
+      "p": "in sich zusammenfallen",
+      "m": "to collapse",
+      "n": "in sich adds the picture of something caving in on itself."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Dieses intensive [[Mittunwollen|0]] ist manchmal sehr [[beschwerlich|1]]. Nichts kann man mehr ungestört tun. Es braucht viel Geduld, nicht [[unwirsch|2]] zu reagieren. Vielleicht hilft es, wenn Sie dem Kind eine Alternative anbieten. Meist wird es aber genau an dem interessiert sein, was Sie in den Händen halten. Am ehesten [[schonen Sie Ihre Nerven|3]], wenn Sie das, was Sie ungestört tun wollen, [[auf den Zeitpunkt verlegen|4]], wenn Ihre Tochter oder Ihr Sohn schläft oder [[in der Obhut|5]] eines Babysitters ist.",
+    "en": "This intense [[wanting to join in|0]] is sometimes very [[trying|1]]. You can't do anything undisturbed any more. It takes a lot of patience not to react [[gruffly|2]]. Perhaps it helps to offer the child an alternative. Usually, though, they will be interested in exactly what you are holding in your hands. The best way to [[spare your nerves|3]] is to [[move|4]] whatever you want to do undisturbed [[to|4]] a time when your daughter or son is asleep or [[in the care of|5]] a babysitter.",
+    "hl": [
+     {
+      "p": "das Mittunwollen",
+      "m": "wanting to join in",
+      "n": "Three verbs' worth in one noun: mit + tun + wollen. German can turn nearly any verb phrase into a neuter noun."
+     },
+     {
+      "p": "beschwerlich",
+      "m": "arduous, trying",
+      "n": "From schwer. Often used of journeys: ein beschwerlicher Weg."
+     },
+     {
+      "p": "unwirsch",
+      "m": "gruff, surly",
+      "n": "A slightly literary word for short-tempered replies. It comes back later: inkonsequent oder unwirsch reagieren."
+     },
+     {
+      "p": "die Nerven schonen",
+      "m": "to spare one's nerves",
+      "n": "schonen = to go easy on. Also: Du musst dich schonen = you need to take it easy (after an illness)."
+     },
+     {
+      "p": "etwas verlegen auf (+ Akk.)",
+      "m": "to move / reschedule to",
+      "n": "Der Termin wurde auf Montag verlegt. verlegen also means to mislay, and as an adjective 'embarrassed'."
+     },
+     {
+      "p": "in der Obhut (+ Gen.)",
+      "m": "in the care of",
+      "n": "Formal. Er steht unter der Obhut seiner Tante."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Das Ausräumen von Schubladen, [[Gestellen|0]], Kästchen in der Küche, aber auch in allen übrigen Räumen ist ein bevorzugtes Spiel der meisten Kinder. Hier sind Ihr Organisationstalent und Ihre Flexibilität [[angesprochen|1]]: Wechseln Sie den Inhalt so, dass alles, was [[nicht in Kinderhände gehört|2]], oben – für das Kind unerreichbar – [[aufbewahrt|3]] wird. In den unteren Regionen befindet sich nur das, was nicht gefährlich ist, nicht [[kaputtgehen|4]] kann und nicht zu viel Zeit braucht, es wieder einzuräumen.",
+    "en": "Emptying drawers, [[shelves|0]] and little cupboards in the kitchen, but also in all the other rooms, is a favourite game of most children. This is where your talent for organising and your flexibility are [[called for|1]]: rearrange the contents so that everything that [[doesn't belong in|2]] children's hands is [[kept|3]] at the top, out of the child's reach. In the lower regions there should be only things that aren't dangerous, can't [[get broken|4]] and don't take too long to put back.",
+    "hl": [
+     {
+      "p": "das Gestell",
+      "m": "shelf, shelving unit",
+      "n": "Swiss usage. In Germany das Gestell is a frame or rack, and a shelf is das Regal."
+     },
+     {
+      "p": "angesprochen sein",
+      "m": "to be called on, to be addressed",
+      "n": "From ansprechen = to speak to. Sie sind angesprochen = this concerns you."
+     },
+     {
+      "p": "gehören in (+ Akk.)",
+      "m": "to belong in",
+      "n": "With a preposition gehören means 'belong somewhere': Das gehört in den Müll. With a dative it means 'belong to': Das gehört mir."
+     },
+     {
+      "p": "aufbewahren",
+      "m": "to keep, to store",
+      "n": "Kühl und trocken aufbewahren = store in a cool, dry place."
+     },
+     {
+      "p": "kaputtgehen",
+      "m": "to break, to get broken",
+      "n": "Something breaks by itself. If someone does it: kaputtmachen. Perfect with sein: ist kaputtgegangen."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Wie wir bereits an früherer Stelle erwähnt haben, können Sie dem Kind eine «Kinderschublade» [[zur Verfügung stellen|0]], die Sie mit geeigneten und attraktiven Haushaltutensilien füllen. [[Gelegentliches|1]] Auswechseln des Inhalts erhöht das Vergnügen. Mit speziellen Schubladensicherungen oder durch [[das Abschrauben der Griffe|2]] können einzelne Schubladen so gesichert werden, dass das Kind sie nicht mehr öffnen kann. Und noch eine [[Anregung|3]]: Nehmen Sie sich Zeit, mit dem Kind zusammen auf Entdeckungsreise zu gehen, und [[lassen Sie sich von seiner Begeisterung anstecken|4]]. Betrachten Sie einmal [[gleichsam|5]] mit den Augen Ihres Kindes Ihre Wohnung. Sie werden staunen, was Sie da alles an Attraktivitäten entdecken.",
+    "en": "As we have already mentioned in an earlier letter, you can [[provide|0]] your child with a “children's drawer”, which you fill with suitable and attractive household utensils. Changing the contents [[now and then|1]] adds to the fun. With special drawer locks, or by [[unscrewing the handles|2]], individual drawers can be secured so that the child can no longer open them. And one more [[suggestion|3]]: take the time to go on a voyage of discovery together with your child, and let yourself be [[infected|4]] by their enthusiasm. Try looking at your home [[as it were|5]] through your child's eyes. You will be amazed at all the attractions you discover there.",
+    "hl": [
+     {
+      "p": "jemandem etwas zur Verfügung stellen",
+      "m": "to provide someone with something",
+      "n": "Extremely common in formal German. Also: zur Verfügung stehen = to be available."
+     },
+     {
+      "p": "gelegentlich",
+      "m": "occasional, now and then",
+      "n": "From die Gelegenheit = opportunity. As an adjective it takes an ending: gelegentliches Auswechseln."
+     },
+     {
+      "p": "das Abschrauben (+ Gen.)",
+      "m": "unscrewing",
+      "n": "durch + noun made from a verb = 'by doing': durch das Abschrauben = by unscrewing. The object becomes a genitive."
+     },
+     {
+      "p": "die Anregung",
+      "m": "suggestion, stimulus",
+      "n": "From anregen = to stimulate, to suggest. Later: Der Blick … kann anregend sein."
+     },
+     {
+      "p": "sich anstecken lassen (von)",
+      "m": "to be infected / carried along (by)",
+      "n": "For illnesses and moods alike. sich lassen + infinitive = to let something be done to you."
+     },
+     {
+      "p": "gleichsam",
+      "m": "as it were, so to speak",
+      "n": "Literary. Everyday alternatives: sozusagen, quasi."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Kleine Kinder sind neugierig und [[ungestüm|0]]. [[Missgeschicke|1]], die ihnen beim Spiel passieren, sind manchmal unangenehm, geschehen jedoch nie [[mit Absicht|2]]. Kinder in diesem Alter können die Folgen ihres Tuns nicht [[abschätzen|3]]. Was für Erwachsene «Zerstörung» ist, bedeutet für kleine Kinder «Untersuchung mit interessanten Folgen». Dass Dinge kaputtgehen können, [[an denen Erwachsene hängen|4]], dass ausgeleerte Blumentöpfe viel Aufwischarbeit verursachen – das hat für sie keine Bedeutung. Der kindliche Erkundungsdrang [[bringt|5]] viel Unordnung und viel Aufräumarbeiten [[mit sich|5]] und bedingt ständige Aufmerksamkeit, damit das Kind sich nicht in Gefahr bringt.",
+    "en": "Small children are curious and [[boisterous|0]]. [[Mishaps|1]] that happen to them while playing are sometimes unpleasant, but they never happen [[on purpose|2]]. Children of this age can't [[foresee|3]] the consequences of what they do. What is “destruction” to adults means “an investigation with interesting results” to small children. The fact that things adults [[are attached to|4]] can get broken, that emptied flowerpots mean a lot of mopping up – none of that matters to them. A child's urge to explore [[brings|5]] a lot of mess and a lot of tidying up [[with it|5]] and calls for constant attention, so that the child doesn't get into danger.",
+    "hl": [
+     {
+      "p": "ungestüm",
+      "m": "boisterous, impetuous",
+      "n": "For lively, uncontrolled energy: eine ungestüme Begrüssung."
+     },
+     {
+      "p": "das Missgeschick",
+      "m": "mishap",
+      "n": "Mir ist ein Missgeschick passiert. The person is dative, just like ihnen in this sentence."
+     },
+     {
+      "p": "mit Absicht",
+      "m": "on purpose",
+      "n": "= absichtlich. Opposite: aus Versehen, versehentlich."
+     },
+     {
+      "p": "abschätzen",
+      "m": "to assess, to foresee",
+      "n": "schätzen = to estimate, to value. Die Folgen sind nicht abzuschätzen."
+     },
+     {
+      "p": "an etwas hängen",
+      "m": "to be attached to something",
+      "n": "an + dative. Ich hänge an diesem alten Auto. Here with a relative pronoun: Dinge, an denen …"
+     },
+     {
+      "p": "mit sich bringen",
+      "m": "to bring with it, to entail",
+      "n": "Fixed phrase: Der neue Job bringt viele Reisen mit sich."
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Illustration: «Hat sie die Schwerkraft immer noch nicht [[kapiert|0]]?»",
+    "en": "Illustration: “Has she still not [[got the hang of|0]] gravity?”",
+    "hl": [
+     {
+      "p": "kapieren",
+      "m": "to get it, to understand",
+      "n": "Colloquial for verstehen. Kapiert? = Got it?"
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Seite 10 fehlt in der vorliegenden Transkription.",
+    "en": "Page 10 is missing from this transcription.",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Viele Verbote und auch Ärger können jedoch vermieden werden, wenn Dinge, die nicht in Kinderhände gehören, [[weggeräumt|0]] werden. Vielleicht sieht die Wohnung dann nicht mehr so schön und [[wohnlich|1]] aus, wie Sie sich das eigentlich wünschen würden. Sie schaffen sich aber einen grossen Freiraum und [[ein Stück weit|2]] mehr innere Gelassenheit, weil Sie das Kind in einer «kindersicheren» Wohnung nicht ständig [[beaufsichtigen|3]] müssen.",
+    "en": "Many prohibitions, and annoyance too, can however be avoided if things that don't belong in children's hands are [[cleared away|0]]. Perhaps the home then no longer looks as lovely and [[cosy|1]] as you would actually like. But you create a lot of freedom for yourself and [[a bit more|2]] inner calm, because in a “childproof” home you don't have to [[supervise|3]] your child constantly.",
+    "hl": [
+     {
+      "p": "wegräumen",
+      "m": "to clear away",
+      "n": "Compare the family: aufräumen (tidy up), einräumen (put in), ausräumen (empty out). All appear in this letter."
+     },
+     {
+      "p": "wohnlich",
+      "m": "cosy, homely",
+      "n": "Only used for rooms and homes. gemütlich is broader."
+     },
+     {
+      "p": "ein Stück weit",
+      "m": "to some extent, a bit",
+      "n": "Very common in spoken and advice-style German. Many people find it overused."
+     },
+     {
+      "p": "jemanden beaufsichtigen",
+      "m": "to supervise someone",
+      "n": "Noun: die Aufsicht = supervision."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "[[Nach wie vor|0]] wird Ihr Kind beim Spielen Ihre Nähe suchen und bevorzugen. Der [[Sichtkontakt|1]] zu Ihnen gibt ihm die notwendige Sicherheit, um [[sich|2]] ruhig und entspannt [[auf sein Spiel einzulassen|2]].",
+    "en": "Your child will [[still|0]] look for your closeness when playing, and prefer it. [[Eye contact|1]] with you gives them the security they need to [[engage|2]] calmly and in a relaxed way with their game.",
+    "hl": [
+     {
+      "p": "nach wie vor",
+      "m": "still, as before",
+      "n": "Literally 'after as before'. More emphatic than immer noch."
+     },
+     {
+      "p": "der Sichtkontakt",
+      "m": "visual contact, being able to see",
+      "n": "Being within sight of someone. Looking into each other's eyes is der Blickkontakt."
+     },
+     {
+      "p": "sich auf etwas einlassen",
+      "m": "to engage with, to get involved in",
+      "n": "auf + accusative. Can be a warning too: Lass dich nicht darauf ein! = Don't get mixed up in it!"
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Nein sagen – wann und wie?",
+    "en": "Saying no – when and how?",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Wenn wir immer wieder [[betonen|0]], dass Kinder einen grossen Freiraum benötigen, so meinen wir damit nicht, ihnen jederzeit alles zu gewähren. Jedes Kind muss lernen, dass es bestimmte Dinge nicht tun darf. [[Sei es|1]], weil sie ihm schaden und es sich dabei verletzen könnte, oder, weil die Eltern dies nicht wollen. Dass die Stereoanlage nicht untersucht werden soll, die Fotoalben nicht [[zerrissen|2]] werden dürfen und das Katzenkistchen nicht zum Ausleeren da ist – das müssen kleine Kinder lernen. Verbote müssen immer wieder klar ausgesprochen werden. Das eine Kind wird ein Nein sofort akzeptieren, ein anderes wird Ihr Verbot vorerst [[missachten|3]] und immer wieder ausprobieren, wie Sie reagieren. Erwarten Sie von einem Kleinkind [[weder|4]] Einsicht [[noch|4]] ein sofortiges Akzeptieren. Dieser Lernprozess braucht viel Zeit. Es dauert noch eine ganze Weile, bis Ihr Kind [[nachvollziehen|5]] kann, warum etwas verboten ist. Erziehung ist [[umso wirkungsvoller, je stärker|6]] sich die Eltern am Entwicklungsverlauf ihres Kindes orientieren.",
+    "en": "When we [[stress|0]] again and again that children need a lot of freedom, we don't mean that they should be allowed everything at all times. Every child must learn that there are certain things they are not allowed to do – [[whether|1]] because these would harm them and they could get hurt, or because the parents don't want it. That the stereo is not to be investigated, the photo albums must not be [[torn up|2]] and the cat's litter tray is not there to be emptied – these are things small children have to learn. Prohibitions must be stated clearly again and again. One child will accept a no at once; another will [[disregard|3]] your prohibition at first and keep trying out how you react. Expect [[neither|4]] understanding [[nor|4]] immediate acceptance from a small child. This learning process takes a lot of time. It will be quite a while yet before your child can [[understand|5]] why something is forbidden. Bringing up a child is [[all the more|6]] effective [[the more closely|6]] parents follow the course of their child's development.",
+    "hl": [
+     {
+      "p": "betonen",
+      "m": "to stress, to emphasise",
+      "n": "For words and for ideas: Das Wort wird auf der ersten Silbe betont."
+     },
+     {
+      "p": "sei es …, oder …",
+      "m": "whether … or …",
+      "n": "A fixed subjunctive of sein: 'be it …'. It returns later as sei es, dass …; sei es, dass …"
+     },
+     {
+      "p": "zerreissen",
+      "m": "to tear up",
+      "n": "zer- means 'to pieces': zerbrechen, zerstören, zerschneiden. Forms: zerriss, zerrissen."
+     },
+     {
+      "p": "missachten",
+      "m": "to disregard, to ignore",
+      "n": "Opposite of beachten. Ein Verbot missachten, die Vorfahrt missachten."
+     },
+     {
+      "p": "weder … noch …",
+      "m": "neither … nor …",
+      "n": "Already negative, so no nicht or kein is added."
+     },
+     {
+      "p": "nachvollziehen",
+      "m": "to understand, to follow (reasoning)",
+      "n": "Das kann ich gut nachvollziehen = I can see why. More about following the reasons than just verstehen."
+     },
+     {
+      "p": "je …, umso / desto …",
+      "m": "the …, the …",
+      "n": "Usually je comes first: Je mehr, desto besser. Here the order is reversed, with umso + comparative in front."
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Seite 12 fehlt in der vorliegenden Transkription.",
+    "en": "Page 12 is missing from this transcription.",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Erlauben und Verbieten verlangt viel [[Fingerspitzengefühl|0]] und Geduld und fordert Eltern auch immer wieder heraus, gesetzte Grenzen kritisch zu beurteilen. Wenn Sie Ihrem Kind in einfachen Worten erklären, warum Sie bestimmte Dinge verbieten, können Sie gleichzeitig überprüfen, ob es wirklich [[einleuchtende|1]] Gründe für das Verbot gibt. [[Bedenken Sie|2]], dass mit allzu vielen Verboten nicht nur Ihr Kind, sondern auch Sie eingeschränkt werden. Sie müssen ja konsequenterweise immer darauf achten, dass Ihre Vorschriften [[befolgt|3]] werden. Wenige, dafür klare und eindeutige Grenzen [[hingegen|4]] werden leichter eingehalten. Wenn Sie ein Nein aussprechen, sollten Sie dies klar und [[mit Nachdruck|5]] tun. Das Kind soll spüren, dass [[es Ihnen ernst ist|6]]. Versuchen Sie, [[Ruhe zu bewahren|7]] und nicht loszuschimpfen – auch wenn ein wiederholtes Nein nötig ist. Klapse auf die Hände sind kein Erziehungsmittel, um Verbote durchzusetzen. Sie gehören ins Kapitel Schlagen.",
+    "en": "Allowing and forbidding calls for a great deal of [[tact|0]] and patience, and again and again it also challenges parents to look critically at the limits they have set. If you explain to your child in simple words why you forbid certain things, you can check at the same time whether there are really [[convincing|1]] reasons for the prohibition. [[Bear in mind|2]] that too many prohibitions restrict not only your child but you as well. After all, to be consistent you always have to make sure that your rules are [[followed|3]]. A few limits that are clear and unambiguous, [[on the other hand|4]], are more easily respected. When you say no, you should do so clearly and [[firmly|5]]. The child should sense that you [[mean it|6]]. Try to [[stay calm|7]] and not start scolding, even if you have to say no again. Slaps on the hand are not a way to bring up a child or to enforce prohibitions. They belong in the chapter on hitting.",
+    "hl": [
+     {
+      "p": "das Fingerspitzengefühl",
+      "m": "tact, sure instinct",
+      "n": "Literally 'fingertip feeling'. For delicate situations that need sensitivity."
+     },
+     {
+      "p": "einleuchtend",
+      "m": "convincing, plausible",
+      "n": "From einleuchten: Das leuchtet mir ein = that makes sense to me."
+     },
+     {
+      "p": "bedenken",
+      "m": "to bear in mind, to consider",
+      "n": "Takes a direct object or a dass-clause. The plural noun Bedenken = doubts, reservations."
+     },
+     {
+      "p": "befolgen",
+      "m": "to follow (rules, advice)",
+      "n": "Takes the accusative: Regeln befolgen. folgen on its own takes the dative: Folgen Sie mir."
+     },
+     {
+      "p": "hingegen",
+      "m": "on the other hand, by contrast",
+      "n": "Written German. Often sits after the first element, as here: … Grenzen hingegen werden …"
+     },
+     {
+      "p": "mit Nachdruck",
+      "m": "firmly, emphatically",
+      "n": "der Nachdruck = emphasis. Adjective: nachdrücklich."
+     },
+     {
+      "p": "es ist mir ernst (mit)",
+      "m": "I mean it, I'm serious (about)",
+      "n": "The person is dative: Ist es dir ernst damit?"
+     },
+     {
+      "p": "Ruhe bewahren",
+      "m": "to stay calm",
+      "n": "Fixed phrase, also on emergency signs: Ruhe bewahren! It comes back in the chapter on illness."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Geduld, Geduld, Geduld …",
+    "en": "Patience, patience, patience …",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Dass Krabbelkinder oft unendlich viel Geduld erfordern, die Sie als Vater oder Mutter nicht immer aufbringen können, wissen wir aus eigener Erfahrung. Bestimmt werden Sie hin und wieder [[inkonsequent|0]] oder unwirsch reagieren, [[schliesslich|1]] sind Sie kein «Erziehungsroboter». Etwas möchten wir Ihnen aber ganz besonders [[ans Herz legen|2]]: Ihr Kind sollte nicht durch Ihre Äusserungen und Verhaltensweisen das Gefühl bekommen, Sie hätten es nicht mehr lieb, wenn es etwas tut, [[das Ihnen nicht passt|3]]. Sagen Sie ihm nicht, es sei kein Liebes oder Sie hätten es gar nicht mehr gern. [[Sperren Sie es nicht allein in seinem Zimmer ein|4]]. Wenn Sie wütend geworden sind, das Kind vielleicht angeschrien haben, so [[schliessen Sie bald wieder Frieden|5]]. Lassen Sie Ihr Kind nicht lange weinen, nehmen Sie es in den Arm und zeigen Sie ihm damit, dass das Gewitter vorbei und [[die Welt wieder in Ordnung ist|6]].",
+    "en": "We know from our own experience that crawlers often demand an endless amount of patience, which you as a father or mother can't always muster. You are bound to react [[inconsistently|0]] or gruffly now and then; [[after all|1]], you are not a “parenting robot”. But there is one thing we would especially like to [[urge you to remember|2]]: your child should not get the feeling, from what you say and how you behave, that you no longer love them when they do something that [[doesn't suit you|3]]. Don't tell them that they are not a good child or that you don't love them any more. Don't [[lock them up|4]] alone in their room. If you have got angry, and have perhaps shouted at the child, [[make peace|5]] again soon. Don't let your child cry for long; take them in your arms and show them that the storm has passed and [[all is well with the world|6]] again.",
+    "hl": [
+     {
+      "p": "inkonsequent",
+      "m": "inconsistent",
+      "n": "False friend: not 'inconsequential'. konsequent = consistent, following through."
+     },
+     {
+      "p": "schliesslich",
+      "m": "after all; finally",
+      "n": "Two meanings: a reason ('after all', as here) or the end of a series ('finally'). In Germany: schließlich."
+     },
+     {
+      "p": "jemandem etwas ans Herz legen",
+      "m": "to urge someone, to recommend warmly",
+      "n": "Literally 'to lay something on someone's heart'. Dative person."
+     },
+     {
+      "p": "etwas passt jemandem (nicht)",
+      "m": "something suits someone (or doesn't)",
+      "n": "Das passt mir nicht = I don't like that. Also for clothes and dates: Passt dir Montag?"
+     },
+     {
+      "p": "einsperren",
+      "m": "to lock up, to lock in",
+      "n": "Separable. Related: aussperren = to lock out, absperren = to lock or cordon off."
+     },
+     {
+      "p": "Frieden schliessen",
+      "m": "to make peace",
+      "n": "German 'closes' peace, just as it closes contracts and friendships: einen Vertrag schliessen, Freundschaft schliessen."
+     },
+     {
+      "p": "die Welt ist (wieder) in Ordnung",
+      "m": "all is well (again)",
+      "n": "Das Gewitter (thunderstorm) is the matching picture for the row that has passed."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Ein Wort zum Schlagen",
+    "en": "A word about hitting",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Kleine Kinder sind anstrengend, können Eltern [[an ihre äussersten Grenzen|0]] bringen. Die meisten Eltern kennen das Gefühl, wenn Wut in ihnen hochsteigt, sie sich [[nur noch mit Mühe|1]] [[beherrschen|2]] können, [[ihnen fast die Hand ausrutscht|3]], sie das Kind schlagen oder schütteln möchten.",
+    "en": "Small children are exhausting and can push parents [[to their absolute limits|0]]. Most parents know the feeling when anger rises up in them, when they can only [[control themselves|2]] [[with difficulty|1]], when they [[almost lash out|3]] and want to hit or shake the child.",
+    "hl": [
+     {
+      "p": "an seine Grenzen kommen / bringen",
+      "m": "to reach / push to one's limits",
+      "n": "an + accusative with bringen. äusserste = utmost, outermost."
+     },
+     {
+      "p": "mit Mühe",
+      "m": "with difficulty",
+      "n": "mit Mühe und Not = only just, by the skin of one's teeth. nur noch = 'only … now'."
+     },
+     {
+      "p": "sich beherrschen",
+      "m": "to control oneself",
+      "n": "Without sich: to master something. Sie beherrscht drei Sprachen."
+     },
+     {
+      "p": "jemandem rutscht die Hand aus",
+      "m": "someone lashes out, slaps",
+      "n": "Literally 'the hand slips'. A euphemism that makes a slap sound like an accident, which is why the letter goes on to name it clearly."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Manchmal hat einen das Kind wirklich geärgert, oft ist man aber auch aus Gründen nervös, die [[überhaupt nichts mit ihm zu tun haben|0]]. Auch wenn es nicht immer einfach ist, sagen Sie zu sich selbst «Halt», wenn Sie Ihr Kind schlagen wollen. [[Wenden Sie sich von ihm ab|1]], schaffen Sie Distanz. Legen Sie Ihr Kind an einen sicheren Ort und gehen Sie kurz aus dem Zimmer. Versuchen Sie, sich zu beruhigen, und suchen Sie Hilfe, wenn Ihnen dies allein [[nicht gelingt|2]]. Gehen Sie zu einer Nachbarin, einem Nachbarn, einer Freundin, einem Freund oder telefonieren Sie mit dem Partner, der Partnerin, der Pro Juventute Elternberatung oder jemandem, dem Sie vertrauen. Schlagen oder Schütteln [[darf nicht sein|3]], das Kind kann gefährliche, sogar lebensbedrohende Verletzungen [[davontragen|4]]. Zudem versteht es nicht, warum Sie es schlagen, es lernt dadurch nichts. Schlagen ist kein Erziehungsmittel, es macht Kinder nur traurig, enttäuscht, [[mutlos|5]] und verängstigt.",
+    "en": "Sometimes the child really has annoyed you, but often you are also on edge for reasons that [[have nothing at all to do with|0]] them. Even if it isn't always easy, say “Stop” to yourself when you want to hit your child. [[Turn away|1]] from them and create some distance. Put your child in a safe place and leave the room briefly. Try to calm down, and look for help if you [[don't manage|2]] this alone. Go to a neighbour or a friend, or phone your partner, the Pro Juventute parents' advice service or someone you trust. Hitting or shaking [[must not happen|3]]; the child can [[suffer|4]] dangerous, even life-threatening injuries. Besides, they don't understand why you are hitting them, and they learn nothing from it. Hitting is not a way to bring up children; it only makes them sad, disappointed, [[discouraged|5]] and frightened.",
+    "hl": [
+     {
+      "p": "nichts zu tun haben mit",
+      "m": "to have nothing to do with",
+      "n": "überhaupt strengthens the negative: überhaupt nichts = nothing at all."
+     },
+     {
+      "p": "sich abwenden von",
+      "m": "to turn away from",
+      "n": "Opposite: sich jemandem zuwenden = to turn to someone, to give someone attention."
+     },
+     {
+      "p": "etwas gelingt jemandem",
+      "m": "someone manages something",
+      "n": "The thing is the subject, the person is dative: Es gelingt mir nicht. Perfect with sein: Es ist mir gelungen."
+     },
+     {
+      "p": "das darf nicht sein",
+      "m": "that must not happen",
+      "n": "Strong and short. nicht dürfen = must not, while nicht müssen = don't have to."
+     },
+     {
+      "p": "davontragen",
+      "m": "to suffer (injuries); to carry off",
+      "n": "Verletzungen davontragen is a set phrase. Also den Sieg davontragen = to win the day."
+     },
+     {
+      "p": "mutlos",
+      "m": "discouraged",
+      "n": "-los = without: mut-los, hilflos, sinnlos (also in this letter: sinnlosen Handlungen)."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Noch immer ist die Meinung [[weit verbreitet|0]]: «[[Ein Klaps|1]] hat noch niemandem geschadet», und Klapse auf die Hände oder auf den Hintern [[seien|2]] keine «richtigen» Schläge. Wir möchten dem klar eine andere Ansicht [[entgegensetzen|3]]: Klapse sind Schläge und sollten nicht als Erziehungsmittel verwendet werden.",
+    "en": "The opinion is still [[widespread|0]] that “[[a smack|1]] never hurt anybody” and that slaps on the hand or on the bottom [[are|2]] not “real” hitting. We would like to [[counter|3]] this clearly with a different view: smacks are hitting, and they should not be used as a means of bringing up children.",
+    "hl": [
+     {
+      "p": "weit verbreitet",
+      "m": "widespread",
+      "n": "From verbreiten = to spread. Ein weit verbreiteter Irrtum = a common misconception."
+     },
+     {
+      "p": "der Klaps",
+      "m": "smack, light slap",
+      "n": "A word that plays down the action, like 'a little smack'. The letter argues against exactly that."
+     },
+     {
+      "p": "seien (Konjunktiv I)",
+      "m": "are (said to be)",
+      "n": "Reported speech: the writers pass on an opinion without sharing it. Earlier: es sei kein Liebes."
+     },
+     {
+      "p": "einer Sache etwas entgegensetzen",
+      "m": "to counter something with something",
+      "n": "Dative + accusative: dem (= this opinion) … eine andere Ansicht."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Es gibt immer wieder Situationen, in denen alle [[guten Vorsätze|0]] nichts mehr nützen, wo Eltern [[nicht mehr ein noch aus wissen|1]]. Sei es, dass Ihr Kind wirklich ein sehr [[eigenwilliges|2]] Persönchen ist, das immer genau das macht, was es nicht soll; sei es, dass Sie übermüdet sind, sich momentan allgemein vom Alltag mit Kind und Haushalt [[überfordert fühlen|3]], finanzielle Sorgen haben, Probleme mit dem Partner, der Partnerin oder mit der Arbeit. Eine Erziehungs- oder Eheberatungsstelle aufzusuchen, [[kostet Überwindung|4]]. Doch es gibt Situationen, in denen es ganz bestimmt besser ist, [[Hilfe in Anspruch zu nehmen|5]]. In vielen Fällen genügen ein paar wenige Gespräche, um alles wieder etwas klarer und vielleicht sogar gelassener zu sehen. Auch die Kinderärztin, der Kinderarzt, die Mütterberaterin oder der Elternnotruf (siehe unter www.projuventute.ch/eltern/fachstellen) sind Ihnen Gesprächspartner in schwierigen Situationen.",
+    "en": "There are always situations in which all [[good intentions|0]] are no longer any use and parents [[are at their wits' end|1]]. It may be that your child really is a very [[headstrong|2]] little person who always does exactly what they shouldn't; it may be that you are overtired, feel generally [[overwhelmed|3]] at the moment by everyday life with child and household, have money worries, or problems with your partner or with work. Going to a parenting or relationship advice centre [[takes some doing|4]]. But there are situations in which it is quite definitely better to [[accept help|5]]. In many cases just a few conversations are enough to see everything a bit more clearly again, and perhaps even more calmly. The paediatrician, the mothers' and babies' adviser or the parents' emergency line (see www.projuventute.ch/eltern/fachstellen) are also there for you to talk to in difficult situations.",
+    "hl": [
+     {
+      "p": "der Vorsatz",
+      "m": "intention, resolution",
+      "n": "gute Vorsätze are also New Year's resolutions. Related to sich etwas vornehmen."
+     },
+     {
+      "p": "nicht ein noch aus wissen",
+      "m": "to be at one's wits' end",
+      "n": "Fixed idiom: knowing neither the way in nor the way out. Also: weder ein noch aus wissen."
+     },
+     {
+      "p": "eigenwillig",
+      "m": "headstrong, with a will of one's own",
+      "n": "eigen (own) + Wille (will). Of art or style it means 'unconventional'."
+     },
+     {
+      "p": "überfordert sein",
+      "m": "to be overwhelmed, out of one's depth",
+      "n": "über + fordern (demand): more is being asked than you can give. Opposite: unterfordert."
+     },
+     {
+      "p": "es kostet Überwindung",
+      "m": "it takes an effort of will",
+      "n": "You have to overcome (überwinden) your own reluctance. Es hat mich viel Überwindung gekostet."
+     },
+     {
+      "p": "etwas in Anspruch nehmen",
+      "m": "to make use of, to accept",
+      "n": "Formal. Also: Das nimmt viel Zeit in Anspruch = it takes up a lot of time."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Zusammen sprechen, zusammen lernen, zusammen sein",
+    "en": "Talking together, learning together, being together",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "[[Waren es|0]] in der allerersten Babyzeit vor allem Fragen der Pflege und der Beziehung zum Kind, welche Sie beschäftigten, so werden [[mit zunehmendem Alter|1]] des Kindes vermehrt Erziehungsfragen aktuell: Wie finde ich die Grenze zwischen Gewährenlassen und Neinsagen? Wie [[verhalte ich mich|2]], wenn ich mich manchmal von allem überfordert fühle? [[Verwöhne ich|3]] mein Kind? Solche Fragen beschäftigen die meisten Eltern – warum nicht gemeinsam darüber reden?",
+    "en": "[[If in the very first baby days it was|0]] above all questions of care and of the relationship with your child that occupied you, then as the child [[gets older|1]] questions of upbringing increasingly come to the fore: how do I find the line between letting them carry on and saying no? How do I [[behave|2]] if I sometimes feel overwhelmed by everything? Am I [[spoiling|3]] my child? Most parents are occupied by questions like these – so why not talk about them together?",
+    "hl": [
+     {
+      "p": "Waren es …, so …",
+      "m": "if it was …, then …",
+      "n": "Verb-first clause without wenn, answered by so. Here it sets up a contrast between then and now rather than a real condition."
+     },
+     {
+      "p": "mit zunehmendem Alter",
+      "m": "with increasing age",
+      "n": "zunehmen = to increase (and to put on weight). Also: mit zunehmender Erfahrung."
+     },
+     {
+      "p": "sich verhalten",
+      "m": "to behave, to act",
+      "n": "das Verhalten = behaviour. For good or bad manners use sich benehmen."
+     },
+     {
+      "p": "verwöhnen",
+      "m": "to spoil, to pamper",
+      "n": "Can be negative (ein verwöhntes Kind) or lovely: Lassen Sie sich verwöhnen!"
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Verschiedene Meinungen helfen, den eigenen Weg zu finden, und manchmal [[tut es einfach gut|0]], zu merken, dass andere Eltern ähnlich [[empfinden|1]]: Neben vielen beglückenden Momenten gibt es auch schwierigere Stunden, neben der grossen Freude [[gehören auch|2]] Unsicherheiten, Ängste und manchmal Ärger über das Kind [[zum Elternalltag|2]]. [[So verschieden|3]] Eltern und Kinder sind, so unterschiedlich sie leben, Elternsein verbindet. Der Blick über die eigene Familie hinaus kann anregend sein und neue Kontakte schaffen.",
+    "en": "Different opinions help you find your own way, and sometimes it simply [[does you good|0]] to notice that other parents [[feel|1]] much the same: alongside many moments of happiness there are also harder hours, and alongside the great joy, uncertainties, fears and sometimes annoyance with the child are also [[part of|2]] everyday life as a parent. [[However different|3]] parents and children are, however differently they live, being a parent creates a bond. Looking beyond your own family can be stimulating and lead to new contacts.",
+    "hl": [
+     {
+      "p": "gut tun (+ Dat.)",
+      "m": "to do someone good",
+      "n": "Das tut mir gut = that does me good. Don't mix it up with Das tut mir leid = I'm sorry."
+     },
+     {
+      "p": "empfinden",
+      "m": "to feel, to perceive",
+      "n": "More about inner perception than fühlen. empfindlich (sensitive) comes from the same word and appears further down."
+     },
+     {
+      "p": "gehören zu",
+      "m": "to be part of",
+      "n": "zu + dative. Das gehört dazu = that's part of it."
+     },
+     {
+      "p": "so … (auch) …, …",
+      "m": "however …, as … as …",
+      "n": "A concession: So müde ich bin, ich komme mit. The main clause follows with normal word order: Elternsein verbindet."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Eltern- und Familienzentren, Elterngruppen und Elternbildungszentren gibt es fast in allen grösseren [[Ortschaften|0]]. Diese Vereinigungen [[bieten|1]] Gesprächsgruppen, Diskussionsabende, Vorträge und Kurse zu den verschiedensten Entwicklungs- und Erziehungsthemen [[an|1]]. Es gibt beispielsweise auch Gruppen für [[Alleinerziehende|2]], für Eltern mit behinderten Kindern, für Zwillings- und Mehrlingseltern oder Krabbelgruppen. [[Erkundigen Sie sich doch|3]] bei Ihrer Gemeinde, bei der Mütter- und Väterberatung, beim Jugendamt, bei der Kirchgemeinde, bei Frauenvereinen oder bei der Dachorganisation für Elternbildung (siehe unter www.projuventute.ch/eltern/fachstellen) über die jeweiligen Angebote.",
+    "en": "There are parents' and family centres, parents' groups and parent education centres in almost all larger [[towns and villages|0]]. These associations [[offer|1]] discussion groups, evening debates, talks and courses on all sorts of topics to do with development and upbringing. There are also groups, for example, for [[single parents|2]], for parents of children with disabilities, for parents of twins and multiples, or crawling groups. Why not [[ask|3]] your local council, the mothers' and fathers' advice service, the youth welfare office, your parish, women's associations or the umbrella organisation for parent education (see www.projuventute.ch/eltern/fachstellen) about what is on offer?",
+    "hl": [
+     {
+      "p": "die Ortschaft",
+      "m": "village, town, locality",
+      "n": "A neutral word for any settlement. Common in Switzerland and in traffic rules: innerhalb der Ortschaft."
+     },
+     {
+      "p": "anbieten",
+      "m": "to offer",
+      "n": "Separable, with the verb parts a full line apart: bieten … an. Always read to the end of the sentence."
+     },
+     {
+      "p": "der / die Alleinerziehende",
+      "m": "single parent",
+      "n": "An adjective used as a noun, so the ending changes: ein Alleinerziehender, eine Alleinerziehende, für Alleinerziehende."
+     },
+     {
+      "p": "sich erkundigen (bei … über / nach …)",
+      "m": "to enquire (with … about …)",
+      "n": "bei + dative for whom you ask. doch makes the instruction friendly: 'why not …'."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Die Teilnahme an solchen Veranstaltungen [[stellt eine zusätzliche Anforderung|0]] an Eltern [[dar|0]]. Wenn Sie daheim oder ausser Haus [[bis über beide Ohren|1]] mit Arbeit eingedeckt sind, möchten Sie sich vielleicht in Ihrer [[kargen|2]] Freizeit nicht auch noch mit Kindererziehung beschäftigen. Doch über sich selbst und das Elternsein mehr zu erfahren und Neues [[dazuzulernen|3]], kann frische Energie geben und Freiraum oder Sicherheit schaffen.",
+    "en": "Taking part in events like these is [[an additional demand|0]] on parents. If you are [[up to your ears|1]] in work at home or outside it, you may not want to spend your [[scant|2]] free time on child-rearing as well. Yet finding out more about yourself and about being a parent, and [[learning|3]] something new, can give you fresh energy and create freedom or confidence.",
+    "hl": [
+     {
+      "p": "darstellen",
+      "m": "to represent, to be",
+      "n": "A formal stand-in for sein: Das stellt ein Problem dar. die Anforderung an + accusative = demand on."
+     },
+     {
+      "p": "bis über beide Ohren",
+      "m": "up to one's ears, head over heels",
+      "n": "Also bis über beide Ohren verliebt = head over heels in love. mit Arbeit eingedeckt = swamped with work."
+     },
+     {
+      "p": "karg",
+      "m": "scant, meagre, barren",
+      "n": "For time, meals, wages and landscapes: eine karge Landschaft."
+     },
+     {
+      "p": "dazulernen",
+      "m": "to learn something new, to add to what you know",
+      "n": "Separable with zu in the middle: dazu-zu-lernen. Man lernt nie aus = you're never done learning."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Krank – was tun?",
+    "en": "Ill – what to do?",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Bei Ihrem Kind treten [[in der Regel|0]] jetzt noch nicht die klassischen Kinderkrankheiten auf, sondern vor allem Infektionen der [[Atemwege|1]] oder der Verdauungsorgane. Sie werden es merken: Ihr Kleines weint mehr, mag nichts essen, ist anders als sonst. Wenn es zum ersten Mal krank ist, kann Sie das sehr [[ängstigen|2]]. Dies ist normal, [[fehlt doch|3]] die Erfahrung, die Schwere einer Erkrankung richtig einzuschätzen. Krankheit gehört jedoch zum Kindsein. Zur Entwicklung des Immunsystems ist der Kontakt mit [[Krankheitserregern|4]] nötig. Viele Eltern teilen auch die Beobachtung, dass ihr Kind nach einer [[durchgestandenen|5]] Krankheit in seiner Entwicklung ein grosses Stück weitergekommen ist.",
+    "en": "[[As a rule|0]], your child won't yet get the classic childhood illnesses now, but mainly infections of the [[airways|1]] or the digestive organs. You will notice: your little one cries more, doesn't want to eat anything, is different from usual. When they are ill for the first time, it can [[frighten|2]] you a great deal. This is normal, since you [[lack|3]] the experience to judge correctly how serious an illness is. But illness is part of being a child. For the immune system to develop, contact with [[germs|4]] is necessary. Many parents also share the observation that their child has come on a good deal in their development after [[getting through|5]] an illness.",
+    "hl": [
+     {
+      "p": "in der Regel",
+      "m": "as a rule, usually",
+      "n": "Often abbreviated i. d. R. die Regel = rule."
+     },
+     {
+      "p": "die Atemwege (Pl.)",
+      "m": "airways, respiratory tract",
+      "n": "der Atem (breath) + der Weg. die Verdauungsorgane = digestive organs, from verdauen = to digest."
+     },
+     {
+      "p": "jemanden ängstigen",
+      "m": "to frighten, to worry someone",
+      "n": "Elevated for Angst machen. Here Sie is the object: das kann Sie ängstigen."
+     },
+     {
+      "p": "…, fehlt doch …",
+      "m": "since … is lacking",
+      "n": "Verb first + doch gives a reason, like da or weil. A literary pattern: Er schwieg, wusste er doch die Antwort nicht."
+     },
+     {
+      "p": "der Krankheitserreger",
+      "m": "germ, pathogen",
+      "n": "der Erreger = the thing that triggers (erregen = to excite, to cause)."
+     },
+     {
+      "p": "durchstehen",
+      "m": "to get through, to come through",
+      "n": "The participle is used as an adjective. Similar in this letter: nach überstandener Krankheit."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Ist Ihr Kind krank, so ist es wichtig, dass Sie Ruhe bewahren, denn Nervosität und Angst [[übertragen sich auf|0]] die kleinen Patienten und beeinflussen das Befinden ungünstig. Wenn Sie sich unsicher fühlen und sich Sorgen machen, rufen Sie [[lieber einmal mehr als weniger|1]] den Kinderarzt, die Kinderärztin an. Sie können sich entspannter Ihrem kranken Kind [[widmen|2]], wenn Sie durch [[die ärztliche Auskunft|3]] beruhigt sind.",
+    "en": "If your child is ill, it is important for you to stay calm, because nervousness and fear [[rub off on|0]] little patients and have a bad influence on how they feel. If you feel unsure and are worried, [[rather|1]] phone the paediatrician [[once too often than once too seldom|1]]. You can [[devote yourself|2]] to your sick child in a more relaxed way once you have been reassured by [[the doctor's information|3]].",
+    "hl": [
+     {
+      "p": "sich übertragen auf (+ Akk.)",
+      "m": "to be passed on to, to rub off on",
+      "n": "For moods and diseases. übertragen without sich: to transmit, to broadcast."
+     },
+     {
+      "p": "lieber einmal mehr als …",
+      "m": "better once too often than …",
+      "n": "Common advice pattern: Lieber einmal zu viel fragen als einmal zu wenig."
+     },
+     {
+      "p": "sich jemandem / etwas widmen",
+      "m": "to devote oneself to",
+      "n": "Dative. The same verb opened the letter: einen Teil des Briefes widmen wir einem Thema."
+     },
+     {
+      "p": "die Auskunft",
+      "m": "information (given on request)",
+      "n": "You ask for it and someone gives it: eine Auskunft geben. ärztlich = from a doctor."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Fieber",
+    "en": "Fever",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Fieber kann eine wichtige Reaktion des Körpers auf gewisse Krankheitserreger sein. Messen Sie [[als Erstes|0]] die Körpertemperatur, und zwar [[im After|1]]. Dies ist nach wie vor die [[zuverlässigste|2]] Methode zur genauen Ermittlung der Körpertemperatur. Als Fieber [[gelten|3]] Temperaturen über 38,5 Grad. Von 37,5 bis zu 38,5 Grad handelt es sich um erhöhte Temperatur. Erschrecken Sie nicht, wenn das Thermometer 40 Grad oder mehr anzeigt: Kinder haben schneller hohes Fieber als Erwachsene. Ob Sie die Ärztin, den Arzt [[beiziehen|4]] oder nicht, ist weniger von der Höhe des Fiebers abhängig als vom Allgemeinzustand des Kindes:",
+    "en": "Fever can be an important reaction of the body to certain germs. [[First of all|0]], take your child's temperature, and do it [[rectally|1]]. This is still the [[most reliable|2]] way to find the exact body temperature. Temperatures above 38.5 degrees [[count as|3]] fever. From 37.5 to 38.5 degrees it is a raised temperature. Don't be alarmed if the thermometer shows 40 degrees or more: children get a high fever more quickly than adults. Whether or not you [[call in|4]] the doctor depends less on how high the fever is than on the child's general condition:",
+    "hl": [
+     {
+      "p": "als Erstes",
+      "m": "first of all",
+      "n": "Capitalised because it is used as a noun. Also: als Nächstes, als Letztes."
+     },
+     {
+      "p": "der After",
+      "m": "anus",
+      "n": "The neutral medical word. Nothing to do with English 'after'."
+     },
+     {
+      "p": "zuverlässig",
+      "m": "reliable",
+      "n": "From sich verlassen auf = to rely on."
+     },
+     {
+      "p": "gelten als",
+      "m": "to count as, to be considered",
+      "n": "als + nominative. Er gilt als Experte. Compare gelten für further up = to apply to."
+     },
+     {
+      "p": "jemanden beiziehen",
+      "m": "to call in, to consult",
+      "n": "Swiss and southern usage. In Germany: hinzuziehen or zurate ziehen."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Wenn es trotz Fieber trinkt, nicht erbricht, keinen Durchfall hat, weiterhin spielt und nicht [[apathisch|0]] ist, [[besteht kein Anlass|1]] zur Sorge. Ein Kind, dessen Allgemeinzustand reduziert ist oder das nicht mehr trinkt, sollte von einem Arzt oder einer Ärztin untersucht werden, auch wenn das Fieber nicht hoch ist. Und wenn Sie das Gefühl haben, Ihr Kind habe nicht nur Fieber, sondern auch Schmerzen, [[empfiehlt es sich|2]], [[abzuklären|3]], ob etwas vorliegt, das [[einer speziellen Behandlung bedarf|4]], wie zum Beispiel eine Ohrenentzündung.",
+    "en": "If they drink despite the fever, don't vomit, have no diarrhoea, carry on playing and aren't [[listless|0]], [[there is no cause|1]] for concern. A child whose general condition is poor or who has stopped drinking should be examined by a doctor, even if the fever isn't high. And if you have the feeling that your child has not only a fever but pain as well, it is [[advisable|2]] to have it [[checked|3]] whether there is something that [[requires|4]] special treatment, such as an ear infection.",
+    "hl": [
+     {
+      "p": "apathisch",
+      "m": "listless, unresponsive",
+      "n": "In medical advice this is a warning sign: a child that hardly reacts."
+     },
+     {
+      "p": "es besteht kein Anlass zu",
+      "m": "there is no cause for",
+      "n": "Formal bestehen = to exist. der Anlass = cause, occasion."
+     },
+     {
+      "p": "es empfiehlt sich, … zu …",
+      "m": "it is advisable to",
+      "n": "Impersonal and polite. empfehlen, empfiehlt, empfahl, empfohlen. It appears three times in this letter."
+     },
+     {
+      "p": "abklären",
+      "m": "to clear up, to have checked",
+      "n": "Very common in Switzerland for doctors and offices. die Abklärung = check, investigation."
+     },
+     {
+      "p": "bedürfen (+ Gen.)",
+      "m": "to require",
+      "n": "One of the few verbs with a genitive object. Formal: Das bedarf einer Erklärung. Everyday: braucht."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Bei hohem Fieber können Sie mit [[Beinwickeln|0]] das Fieber [[senken|1]]. Beinwickel nur anwenden, wenn das Kind warme Beine und Füsse hat und Ihr Kind diese Behandlung mag. [[Tauchen Sie|2]] eine Gazewindel in kühles Wasser, dem Sie ein wenig Essig oder Zitronensaft [[beigegeben|3]] haben. [[Drücken Sie die Windel aus|4]] und wickeln Sie sie um Wade und Fuss des Kindes.",
+    "en": "If the fever is high, you can [[bring|1]] it [[down|1]] with [[leg compresses|0]]. Use leg compresses only if the child has warm legs and feet and your child likes this treatment. [[Dip|2]] a gauze nappy in cool water to which you have [[added|3]] a little vinegar or lemon juice. [[Wring out|4]] the nappy and wrap it around the child's calf and foot.",
+    "hl": [
+     {
+      "p": "der Wickel",
+      "m": "compress, wrap",
+      "n": "A classic home remedy. From wickeln = to wrap (and to change a nappy). Often called Wadenwickel."
+     },
+     {
+      "p": "senken",
+      "m": "to lower, to bring down",
+      "n": "Transitive: das Fieber senken, die Preise senken. By itself it goes down: das Fieber sinkt."
+     },
+     {
+      "p": "tauchen",
+      "m": "to dip; to dive",
+      "n": "in + accusative, because of the direction: in kühles Wasser."
+     },
+     {
+      "p": "beigeben",
+      "m": "to add",
+      "n": "Formal, for ingredients. More common: dazugeben, hinzufügen. dem is a relative pronoun: Wasser, dem Sie … beigegeben haben."
+     },
+     {
+      "p": "ausdrücken",
+      "m": "to squeeze out",
+      "n": "Also an orange or a cigarette, and figuratively to express: sich ausdrücken."
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Seite 17 fehlt in der vorliegenden Transkription.",
+    "en": "Page 17 is missing from this transcription.",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Umwickeln Sie das Ganze mit einem Frottee- oder Wolltuch. Falls die Füsse des Kindes sich nach etwa zehn Minuten immer noch [[heiss anfühlen|0]], [[erneuern|1]] Sie den Wickel. Kontrollieren Sie [[anschliessend|2]] die Temperatur mit dem Fiebermesser. Manchmal sind nach ärztlicher Verordnung auch [[fiebersenkende|3]] Medikamente [[angezeigt|4]].",
+    "en": "Wrap the whole thing in a terry or woollen cloth. If the child's feet still [[feel hot|0]] after about ten minutes, [[renew|1]] the compress. [[Afterwards|2]], check their temperature with the thermometer. Sometimes [[fever-reducing|3]] medicines, prescribed by a doctor, are also [[called for|4]].",
+    "hl": [
+     {
+      "p": "sich anfühlen",
+      "m": "to feel (to the touch)",
+      "n": "The thing is the subject: Der Stoff fühlt sich weich an. A person feeling something: ich fühle."
+     },
+     {
+      "p": "erneuern",
+      "m": "to renew, to replace",
+      "n": "er- + neu. Similar verbs: erweitern (weit), erleichtern (leicht)."
+     },
+     {
+      "p": "anschliessend",
+      "m": "afterwards, then",
+      "n": "In Germany: anschließend. A good alternative to always writing dann."
+     },
+     {
+      "p": "fiebersenkend",
+      "m": "fever-reducing",
+      "n": "Noun + present participle: das Fieber senken becomes fiebersenkend. Also: schmerzstillend = pain-relieving."
+     },
+     {
+      "p": "angezeigt sein",
+      "m": "to be called for, advisable",
+      "n": "Formal, often medical. anzeigen otherwise = to display, or to report to the police."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Eine harmlose Erkrankung, die typischerweise im ersten Lebensjahr [[auftritt|0]], ist das «[[Dreitagefieber|1]]». Das Kind hat drei Tage hohes Fieber ohne weitere Symptome. Wichtig ist, dass Ihr Kind [[genügend|2]] trinkt. Nach dem [[Abklingen|3]] des Fiebers kann sich am Körper kurzzeitig ein feiner [[Ausschlag|4]] zeigen.",
+    "en": "A harmless illness that typically [[occurs|0]] in the first year of life is “[[three-day fever|1]]” (roseola). The child has a high fever for three days with no other symptoms. The important thing is that your child drinks [[enough|2]]. Once the fever has [[died down|3]], a fine [[rash|4]] may appear on the body for a short time.",
+    "hl": [
+     {
+      "p": "auftreten",
+      "m": "to occur",
+      "n": "Separable, but it stays in one piece at the end of a relative clause: die … auftritt. Main clause: Die Krankheit tritt … auf."
+     },
+     {
+      "p": "das Dreitagefieber",
+      "m": "roseola, three-day fever",
+      "n": "The everyday name in German. Doctors call it Exanthema subitum."
+     },
+     {
+      "p": "genügend",
+      "m": "enough, sufficient",
+      "n": "= genug, slightly more formal. It never takes an ending here: genügend Zeit."
+     },
+     {
+      "p": "abklingen",
+      "m": "to subside, to die down",
+      "n": "For symptoms, pain and noise. Related to klingen (to sound): the sound fades away."
+     },
+     {
+      "p": "der Ausschlag",
+      "m": "rash",
+      "n": "Also in den Ausschlag geben = to tip the balance."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Es gibt Kinder, die [[im Zusammenhang mit|0]] hohem Fieber plötzlich kurz [[das Bewusstsein verlieren|1]] und mit Armen und Beinen [[zucken|2]]. Ein solcher [[Fieberkrampf|3]] ist eine Art ungefährlicher epileptischer Anfall, der Eltern sehr ängstigen kann. Wenn es bei Ihrem Kind zu einem Fieberkrampf kommt, sollten Sie Ihre Kinderärztin, Ihren Kinderarzt kontaktieren.",
+    "en": "There are children who, [[in connection with|0]] a high fever, suddenly [[lose consciousness|1]] briefly and [[twitch|2]] their arms and legs. Such a [[febrile seizure|3]] is a kind of harmless epileptic fit that can be very frightening for parents. If your child has a febrile seizure, you should contact your paediatrician.",
+    "hl": [
+     {
+      "p": "im Zusammenhang mit",
+      "m": "in connection with",
+      "n": "der Zusammenhang = connection, context. aus dem Zusammenhang gerissen = taken out of context."
+     },
+     {
+      "p": "das Bewusstsein verlieren",
+      "m": "to lose consciousness",
+      "n": "bewusst = conscious, aware. bewusstlos = unconscious."
+     },
+     {
+      "p": "zucken",
+      "m": "to twitch, to jerk",
+      "n": "mit + dative for the body part: mit Armen und Beinen zucken, mit den Schultern zucken = to shrug."
+     },
+     {
+      "p": "der Fieberkrampf",
+      "m": "febrile seizure",
+      "n": "der Krampf = cramp, spasm. Plural: Fieberkrämpfe."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Hinweise zur Pflege eines kranken Kindes",
+    "en": "Tips for looking after a sick child",
+    "hl": []
+   },
+   {
+    "k": "li",
+    "de": "– [[Überheizen|0]] Sie das Zimmer nicht und sorgen Sie für frische und [[eher|1]] feuchte Luft, zum Beispiel durch einen Luftbefeuchter, feuchte Tücher etc. [[«Nebeln»|2]] Sie das Kind aber nicht völlig damit [[ein|2]], sondern stellen Sie den Feuchtigkeitsgrad auf 50 Prozent.",
+    "en": "– Don't [[overheat|0]] the room, and make sure the air is fresh and [[fairly|1]] humid, for example with a humidifier, damp cloths and so on. But don't completely “[[fog in|2]]” the child; set the humidity to 50 per cent.",
+    "hl": [
+     {
+      "p": "überheizen",
+      "m": "to overheat (a room)",
+      "n": "Not separable here, so überheizt has no ge-. heizen = to heat."
+     },
+     {
+      "p": "eher",
+      "m": "rather, fairly, on the … side",
+      "n": "eher feucht = on the humid side. Also 'sooner': Komm doch eher!"
+     },
+     {
+      "p": "einnebeln",
+      "m": "to shroud in fog",
+      "n": "From der Nebel = fog. The quotation marks show that the writers are joking."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– [[Decken|0]] Sie das fiebernde Kind nicht zu warm [[zu|0]] und [[ziehen|1]] Sie es mit leichter Bekleidung [[an|1]].",
+    "en": "– Don't [[cover|0]] a feverish child too warmly, and [[dress|1]] them in light clothing.",
+    "hl": [
+     {
+      "p": "zudecken",
+      "m": "to cover up (in bed)",
+      "n": "Separable, with zu at the very end. Beware: the zu before warm means 'too'."
+     },
+     {
+      "p": "jemanden anziehen",
+      "m": "to dress someone",
+      "n": "With leichter Bekleidung: feminine dative, no article, so the adjective carries the -er."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Regelmässiges, kurzes [[Lüften|0]] des Zimmers ist sinnvoll. Auch kranke Kinder brauchen Luft, Licht und Sonne.",
+    "en": "– Regularly [[airing|0]] the room for a short time makes sense. Sick children need air, light and sun too.",
+    "hl": [
+     {
+      "p": "lüften",
+      "m": "to air (a room)",
+      "n": "Something of a national habit: windows wide open for a few minutes (Stosslüften), even in winter."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– [[Machen Sie sich keine Sorgen|0]], wenn das Kind keinen [[Appetit|1]] hat. Was es jetzt an Gewicht verliert, wird es nach überstandener Krankheit [[nachholen|2]]. Respektieren Sie deshalb, wenn es nicht essen will. Oft sind Kinder auch appetitlos, bevor sie richtig krank werden und auch noch einige Tage danach. Nach kurzer Zeit wird Ihr Kind aber wieder normal essen.",
+    "en": "– Don't [[worry|0]] if the child has no [[appetite|1]]. The weight they lose now they will [[catch up on|2]] once they are over the illness. So respect it if they don't want to eat. Children often have no appetite before they become properly ill, either, and for a few days afterwards. But after a short time your child will eat normally again.",
+    "hl": [
+     {
+      "p": "sich Sorgen machen (um)",
+      "m": "to worry (about)",
+      "n": "sich is dative: Mach dir keine Sorgen! um + accusative."
+     },
+     {
+      "p": "der Appetit",
+      "m": "appetite",
+      "n": "Appetit haben auf + accusative = to fancy something. appetitlos = without appetite."
+     },
+     {
+      "p": "nachholen",
+      "m": "to catch up on, to make up for",
+      "n": "Also for sleep, exams and missed parties: Das holen wir nach!"
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Trinken ist wichtiger als Essen. Sie können Ihr Kind daher öfters [[stillen|0]] oder ihm [[den Schoppen|1]] anbieten, wenn es das mag. Bieten Sie der kleinen Patientin, dem kleinen Patienten zudem immer wieder Wasser, Tee oder [[verdünnten|2]] Fruchtsaft an. Probieren Sie aus, was dem Kind schmeckt. Getränke müssen nicht warm sein, vielleicht [[bevorzugt|3]] das Kind etwas Kühles.",
+    "en": "– Drinking is more important than eating. So you can [[breastfeed|0]] your child more often or offer them [[the bottle|1]], if they like that. Also keep offering your little patient water, tea or [[diluted|2]] fruit juice. Try out what the child likes. Drinks don't have to be warm; perhaps the child [[prefers|3]] something cool.",
+    "hl": [
+     {
+      "p": "stillen",
+      "m": "to breastfeed; to satisfy",
+      "n": "Literally 'to make still'. Hunger, Durst or Neugier stillen: the preview of the next letter has Hunger stillen."
+     },
+     {
+      "p": "der Schoppen",
+      "m": "baby's bottle",
+      "n": "Swiss German for das Fläschchen. In Germany ein Schoppen is a glass of wine, so take care!"
+     },
+     {
+      "p": "verdünnen",
+      "m": "to dilute, to water down",
+      "n": "From dünn = thin. verdünnt = diluted."
+     },
+     {
+      "p": "etwas bevorzugen",
+      "m": "to prefer something",
+      "n": "More formal than lieber mögen. Appeared earlier as an adjective: ein bevorzugtes Spiel."
+     }
+    ]
+   },
+   {
+    "k": "li",
+    "de": "– Erwachsene und Kinder [[schätzen|0]] oft die wohltuende Wirkung von Wickeln. Warum nicht einmal ausprobieren? Sie werden schnell merken, ob Ihr Kind dies gerne hat. Mit [[Salben|1]], Dämpfen und [[ätherischen Ölen|2]] (zum Beispiel Eukalyptus) [[ist|3]] bei Kleinkindern allerdings [[Vorsicht geboten|3]].",
+    "en": "– Adults and children often [[appreciate|0]] the soothing effect of compresses. Why not give them a try? You will soon notice whether your child likes this. With [[ointments|1]], vapours and [[essential oils|2]] (eucalyptus, for example), however, [[caution is advised|3]] with small children.",
+    "hl": [
+     {
+      "p": "etwas schätzen",
+      "m": "to appreciate, to value",
+      "n": "Also 'to estimate': Ich schätze, es dauert eine Stunde."
+     },
+     {
+      "p": "die Salbe",
+      "m": "ointment",
+      "n": "From the pharmacy. A cream is die Creme, a gel das Gel."
+     },
+     {
+      "p": "das ätherische Öl",
+      "m": "essential oil",
+      "n": "'Ethereal' oil in German, because it evaporates. Not essenziell."
+     },
+     {
+      "p": "Vorsicht ist geboten",
+      "m": "caution is advised",
+      "n": "The same phrase as in the Burgunderblutalgen leaflet. bei + dative says in what case."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "[[Bei allen Konsultationen|0]] am Telefon oder [[in der Praxis|1]] ist Ihnen die medizinische Fachperson dankbar, wenn Sie genaue Angaben über Höhe und Dauer des Fiebers machen können und mitteilen, ob das Kind trinkt. Es empfiehlt sich, alles Wichtige – auch eigene Fragen – [[schriftlich festzuhalten|2]] und zum Arztbesuch mitzunehmen, denn oft [[gehen|4]] die Angaben in der [[Aufregung|3]] teilweise [[vergessen|4]].",
+    "en": "[[In all consultations|0]], by phone or at the [[surgery|1]], the medical professional will be grateful if you can give exact details of how high the fever is and how long it has lasted, and say whether the child is drinking. It is a good idea to [[write down|2]] everything important, including your own questions, and take it with you to the doctor's, because in all the [[excitement|3]] some of the details often [[get forgotten|4]].",
+    "hl": [
+     {
+      "p": "die Konsultation",
+      "m": "consultation, appointment",
+      "n": "Usual in Switzerland for a visit to the doctor. In Germany: der Arzttermin, der Arztbesuch."
+     },
+     {
+      "p": "die Praxis",
+      "m": "(doctor's) surgery, practice",
+      "n": "Also the opposite of theory: in der Praxis = in practice. Context decides."
+     },
+     {
+      "p": "etwas schriftlich festhalten",
+      "m": "to put down in writing",
+      "n": "festhalten = to hold on to, and so to record."
+     },
+     {
+      "p": "die Aufregung",
+      "m": "excitement, agitation",
+      "n": "aufregend at the start of the letter was positive; here it is stress. sich aufregen = to get upset."
+     },
+     {
+      "p": "vergessen gehen",
+      "m": "to be forgotten",
+      "n": "Swiss usage: Das ist vergessen gegangen. In Germany: wird vergessen, gerät in Vergessenheit."
+     }
+    ]
+   },
+   {
+    "k": "h",
+    "de": "Was man sonst noch wissen sollte",
+    "en": "What else you should know",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Kinder bleiben eigentlich nur dann ruhig im Bett liegen, wenn sie sehr krank sind, hohes Fieber haben und sich so [[matt|0]] fühlen, dass jede Bewegung sie anstrengt. Leichtes Fieber, Durchfall oder [[Erbrechen|1]] ist vom Kind her kein Grund, im Bett liegen zu bleiben.",
+    "en": "Children really only stay lying quietly in bed when they are very ill, have a high fever and feel so [[weak|0]] that every movement is an effort. As far as the child is concerned, a slight fever, diarrhoea or [[vomiting|1]] is no reason to stay in bed.",
+    "hl": [
+     {
+      "p": "matt",
+      "m": "weak, worn out",
+      "n": "Also 'matt' (not shiny) and 'checkmate': Schachmatt."
+     },
+     {
+      "p": "das Erbrechen",
+      "m": "vomiting",
+      "n": "The neutral medical word. sich erbrechen or erbrechen; colloquial: kotzen (coarse), spucken (for babies)."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Vielleicht ist es an solchen Tagen ein wenig [[misslaunig|0]], möchte aber trotzdem spielen. Ihr kleiner Patient, Ihre kleine Patientin [[beansprucht Sie|1]] an Krankheitstagen mehr als sonst, wahrscheinlich werden Sie auch nachts öfter aufstehen müssen. Trotzdem ist es gut, wenn [[im Übrigen|2]] alles [[im Gewohnten abläuft|3]].",
+    "en": "On days like these they may be a little [[bad-tempered|0]] but still want to play. Your little patient [[makes more demands on you|1]] than usual on sick days, and you will probably also have to get up more often at night. Even so, it is good if everything [[otherwise|2]] [[goes on as usual|3]].",
+    "hl": [
+     {
+      "p": "misslaunig",
+      "m": "bad-tempered, grumpy",
+      "n": "die Laune = mood. Also: schlecht gelaunt. miss- marks something gone wrong: Missgeschick, missachten."
+     },
+     {
+      "p": "jemanden beanspruchen",
+      "m": "to make demands on someone",
+      "n": "Same family as in Anspruch nehmen. anspruchsvoll = demanding."
+     },
+     {
+      "p": "im Übrigen",
+      "m": "otherwise; by the way",
+      "n": "Capitalised. Compare übrigens (by the way), as in the title of the last chapter."
+     },
+     {
+      "p": "ablaufen",
+      "m": "to go, to proceed",
+      "n": "How something unfolds: Alles lief gut ab. Also 'to expire': Der Pass ist abgelaufen."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Ein krankes Kind ist ganz besonders auf die [[Zuneigung|0]] und Aufmerksamkeit der Eltern angewiesen. Damit es sich nicht einsam und [[verlassen|1]] fühlt, können Sie es so betten, dass es in Ihrer Nähe ist. Vielleicht hat es auch ein grösseres Bedürfnis nach Körperkontakt und [[Getragenwerden|2]]. Für die Eltern sind Krankheitstage meist sehr anstrengend. Oft müssen Vorhaben [[verschoben|3]] oder abgesagt werden, der Haushalt [[gerät durcheinander|4]], und vieles, was zu erledigen wäre, bleibt liegen. Der ausser Haus tätige Elternteil kann viel zur Erleichterung der Situation beitragen, indem er am Abend die Betreuung des Kindes übernimmt und der Partnerin, dem Partner dadurch die dringend nötige [[Verschnaufpause|5]] verschafft.",
+    "en": "A sick child depends especially on their parents' [[affection|0]] and attention. So that they don't feel lonely and [[abandoned|1]], you can make up their bed so that they are close to you. Perhaps they also have a greater need for physical contact and [[being carried|2]]. For the parents, sick days are usually very exhausting. Plans often have to be [[postponed|3]] or cancelled, the household [[gets into a muddle|4]], and much that needs doing is left undone. The parent who works outside the home can do a lot to make things easier by taking over care of the child in the evening and so giving their partner the urgently needed [[breather|5]].",
+    "hl": [
+     {
+      "p": "die Zuneigung",
+      "m": "affection",
+      "n": "From sich zuneigen = to lean towards. Opposite: die Abneigung = dislike."
+     },
+     {
+      "p": "verlassen",
+      "m": "abandoned; to leave",
+      "n": "Here an adjective. The verb always has an object: Sie verlässt das Haus. sich verlassen auf = to rely on."
+     },
+     {
+      "p": "das Getragenwerden",
+      "m": "being carried",
+      "n": "Even a passive can become a noun: getragen werden → das Getragenwerden."
+     },
+     {
+      "p": "verschieben",
+      "m": "to postpone; to shift",
+      "n": "verschoben (put off to later) versus abgesagt (cancelled): a useful pair for appointments."
+     },
+     {
+      "p": "durcheinandergeraten",
+      "m": "to get into a muddle",
+      "n": "geraten = to get into (a state), usually unintended: in Panik geraten, in Unordnung geraten."
+     },
+     {
+      "p": "die Verschnaufpause",
+      "m": "breather",
+      "n": "verschnaufen = to catch one's breath. A friendly word for a short rest."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Kleine Kinder sind meist schnell wieder gesund, und bald sind [[die durch die vermehrte Betreuung bedingten Einschränkungen|0]] der Hobbys, [[des Ausgangs|1]] und der beruflichen Verpflichtungen nicht mehr nötig. Lassen Sie Ihrem Kind aber genügend Zeit, [[wieder richtig auf die Beine zu kommen|2]]. [[Nehmen|3]] Sie die gewohnten Aktivitäten langsam [[wieder auf|3]]. Zeigen Sie Verständnis und [[nehmen Sie darauf Rücksicht|4]], wenn Ihr Sohn oder Ihre Tochter noch etwas reduziert oder [[anhänglicher|5]] ist und nicht so gut schläft.",
+    "en": "Small children usually recover quickly, and soon the restrictions on hobbies, [[going out|1]] and work commitments [[brought about by the extra care|0]] are no longer necessary. But give your child enough time to [[get back on their feet|2]] properly. [[Resume|3]] your usual activities slowly. Be understanding and [[make allowances|4]] if your son or daughter is still a bit under the weather or more [[clingy|5]] and doesn't sleep so well.",
+    "hl": [
+     {
+      "p": "bedingt durch",
+      "m": "caused by, due to",
+      "n": "An extended adjective: everything between die and Einschränkungen describes the noun. Read the noun first, then go back: the restrictions, caused by the extra care."
+     },
+     {
+      "p": "der Ausgang",
+      "m": "going out; exit",
+      "n": "Swiss: in den Ausgang gehen = to go out for the evening. Elsewhere mostly 'exit' or 'outcome'."
+     },
+     {
+      "p": "wieder auf die Beine kommen",
+      "m": "to get back on one's feet",
+      "n": "German uses legs, not feet. Works for health and for money."
+     },
+     {
+      "p": "etwas wieder aufnehmen",
+      "m": "to resume something",
+      "n": "Separable, with several words in between: Nehmen Sie … wieder auf."
+     },
+     {
+      "p": "Rücksicht nehmen auf (+ Akk.)",
+      "m": "to be considerate of, to make allowances for",
+      "n": "darauf points ahead to the wenn-clause. rücksichtslos = inconsiderate."
+     },
+     {
+      "p": "anhänglich",
+      "m": "clingy, affectionate",
+      "n": "From hängen an. Comparative: anhänglicher als sonst."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Wenn Sie [[berufstätig|0]] und vielleicht auch noch allein erziehend sind, [[stellt Sie|1]] die Krankheit Ihres Kindes [[vor zusätzliche Probleme|1]]. Es empfiehlt sich, [[im Voraus|2]] abzuklären, wie diese Frage an Ihrem Arbeitsplatz geregelt ist. Im Pro Juventute Elternbrief 6 haben wir bereits auf Ihre Rechte hingewiesen: Pro Krankheitsfall [[stehen Ihnen|3]] in der Regel pro Elternteil drei Freitage [[zur Verfügung|3]]. Denken Sie auch daran, mit Ihrer Krippe, Tagesfamilie oder der sonstigen Betreuungsperson vorzeitig abzusprechen, welche Regelungen für den Krankheitsfall bestehen. Im Notfall kann es [[entlastend|4]] sein, eine vertraute Person zu kontaktieren, die [[vorübergehend|5]] das kranke Kind betreut.",
+    "en": "If you [[go out to work|0]] and are perhaps also bringing up your child alone, your child's illness [[presents you with|1]] additional problems. It is a good idea to find out [[in advance|2]] how this matter is dealt with at your workplace. In Pro Juventute parents' letter 6 we already pointed out your rights: as a rule, each parent [[is entitled to|3]] three days off per case of illness. Also remember to agree early on with your nursery, childminding family or other carer what arrangements are in place in case of illness. In an emergency it can be [[a relief|4]] to contact a trusted person who can look after the sick child [[temporarily|5]].",
+    "hl": [
+     {
+      "p": "berufstätig",
+      "m": "working, employed",
+      "n": "der Beruf = occupation. Sind Sie berufstätig? is a standard question on forms."
+     },
+     {
+      "p": "jemanden vor ein Problem stellen",
+      "m": "to present someone with a problem",
+      "n": "Sie is the object here, die Krankheit the subject. vor + accusative."
+     },
+     {
+      "p": "im Voraus",
+      "m": "in advance",
+      "n": "Capital V, one r. Vielen Dank im Voraus! = Thank you in advance."
+     },
+     {
+      "p": "jemandem zur Verfügung stehen",
+      "m": "to be available to someone",
+      "n": "The partner of zur Verfügung stellen. This describes the rules when the letter was written; check the current ones."
+     },
+     {
+      "p": "entlastend",
+      "m": "a relief, taking the pressure off",
+      "n": "die Last = burden, ent- = away. Opposite: belastend."
+     },
+     {
+      "p": "vorübergehend",
+      "m": "temporary, temporarily",
+      "n": "From vorübergehen = to pass by. Shop sign: Vorübergehend geschlossen."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "[[Das wars|0]] für den Moment von unserer Seite her. Bis zum nächsten Mal.",
+    "en": "[[That's all|0]] from us for the moment. Until next time.",
+    "hl": [
+     {
+      "p": "Das wars.",
+      "m": "That's it. / That's all.",
+      "n": "Short for das war es, also written Das war's. In a shop: Das wars, danke."
+     }
+    ]
+   },
+   {
+    "k": "sign",
+    "de": "Ihr Pro Juventute Elternbriefe-Team",
+    "en": "Your Pro Juventute parents' letters team",
+    "hl": []
+   },
+   {
+    "k": "h",
+    "de": "Im nächsten Pro Juventute Elternbrief",
+    "en": "In the next Pro Juventute parents' letter …",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "… geht es [[einmal mehr|0]] darum, dass Essen mehr ist als Hunger stillen. Es ist ein wichtiges, … regelmässig [[wiederkehrendes|1]] Ritual, das Menschen miteinander verbindet. Sitzt Ihr Kind schon mit Ihnen am Tisch und patscht fröhlich in seinem [[Brei|2]] herum? Wenn ja, so wird Ihre «[[Tafelrunde|3]]» bestimmt [[um einiges|4]] lebendiger und bewegter geworden sein – und das [[wohl|5]] nicht immer nur zu Ihrer Freude! Essen soll aber Genuss für alle sein, daher beschäftigen wir uns im nächsten Pro Juventute Elternbrief eingehend mit dem Familientisch und geben praktische Tipps zur Ernährung des Kleinkindes.",
+    "en": "… it is [[once again|0]] about eating being more than satisfying hunger. It is an important, regularly [[recurring|1]] ritual that brings people together. Is your child already sitting at the table with you, happily splashing about in their [[mash|2]]? If so, your “[[round table|3]]” will certainly have become [[quite a bit|4]] livelier and more eventful – and [[probably|5]] not always to your delight! But eating should be a pleasure for everyone, so in the next Pro Juventute parents' letter we will look in detail at the family table and give practical tips on feeding small children.",
+    "hl": [
+     {
+      "p": "einmal mehr",
+      "m": "once again",
+      "n": "= wieder einmal. Compare lieber einmal mehr = better once too often."
+     },
+     {
+      "p": "wiederkehren",
+      "m": "to recur, to return",
+      "n": "wieder + kehren, as in umkehren and zurückkehren."
+     },
+     {
+      "p": "der Brei",
+      "m": "mash, purée, porridge",
+      "n": "Baby food in general. Proverb: Viele Köche verderben den Brei = too many cooks spoil the broth."
+     },
+     {
+      "p": "die Tafelrunde",
+      "m": "(King Arthur's) round table",
+      "n": "A joke: die Tafel is a festive table, and die Ritter der Tafelrunde are the Knights of the Round Table."
+     },
+     {
+      "p": "um einiges (+ Komparativ)",
+      "m": "quite a bit, considerably",
+      "n": "um gives the size of a difference: um zwei Jahre älter, um einiges besser."
+     },
+     {
+      "p": "wohl",
+      "m": "probably, I suppose",
+      "n": "A softening particle that signals an assumption: Er ist wohl krank."
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Seite 21 fehlt in der vorliegenden Transkription.",
+    "en": "Page 21 is missing from this transcription.",
+    "hl": []
+   },
+   {
+    "k": "h",
+    "de": "Und übrigens …",
+    "en": "And by the way …",
+    "hl": []
+   },
+   {
+    "k": "h",
+    "de": "Schutz vor der Sonne",
+    "en": "Protection from the sun",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "[[Ein Zuviel an|0]] Sonnenbestrahlung [[hat|1]] Sonnenbrand [[zur Folge|1]], der sich in geröteter, gereizter Haut und allenfalls Schmerzen [[bemerkbar macht|2]]. Gefährlicher als diese äusseren Zeichen sind jedoch die unsichtbaren Folgen: jedes Zuviel an Sonnenstrahlen beschädigt die Hautzellen. Aus beschädigten Zellen kann Hautkrebs entstehen. Es ist deshalb nötig, Sonnenbrände vom Kindesalter an [[unbedingt|3]] zu vermeiden, denn diese erhöhen das Risiko, im Erwachsenenalter [[an Hautkrebs zu erkranken|4]]. Kleine Kinder sind besonders [[empfindlich auf|5]] Sonnenbestrahlung. Da der Eigenschutz der Haut und der Augen noch nicht vollständig ausgebildet ist, können die schädlichen UV-Strahlen ungehinderter eindringen.",
+    "en": "[[Too much|0]] sun [[results in|1]] sunburn, which [[shows itself|2]] in reddened, irritated skin and possibly pain. But more dangerous than these outward signs are the invisible consequences: every excess of sunlight damages the skin cells. Skin cancer can develop from damaged cells. It is therefore necessary to avoid sunburn [[at all costs|3]] from childhood onwards, because it increases the risk of [[developing|4]] skin cancer as an adult. Small children are particularly [[sensitive to|5]] sunlight. Since the natural protection of the skin and eyes is not yet fully developed, harmful UV rays can penetrate more easily.",
+    "hl": [
+     {
+      "p": "ein Zuviel an (+ Dat.)",
+      "m": "an excess of, too much",
+      "n": "zu viel (two words) turned into a noun (one word, capital Z). Opposite: ein Zuwenig."
+     },
+     {
+      "p": "etwas zur Folge haben",
+      "m": "to result in something",
+      "n": "Watch the direction: the cause is the subject. Der Regen hatte eine Überschwemmung zur Folge."
+     },
+     {
+      "p": "sich bemerkbar machen",
+      "m": "to show, to make itself felt",
+      "n": "From bemerken = to notice. -bar = -able: bemerkbar, erreichbar, essbar."
+     },
+     {
+      "p": "unbedingt",
+      "m": "at all costs, absolutely",
+      "n": "Literally 'unconditionally'. Du musst unbedingt kommen! nicht unbedingt = not necessarily."
+     },
+     {
+      "p": "erkranken an (+ Dat.)",
+      "m": "to fall ill with, to develop",
+      "n": "More formal than krank werden. Perfect with sein."
+     },
+     {
+      "p": "empfindlich (auf / gegen)",
+      "m": "sensitive (to)",
+      "n": "Watch out: sensibel is 'sensitive' about feelings, and empfindlich is used for skin, teeth and easily hurt people."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Kleine Kinder unter einem Jahr sollten deshalb [[keinerlei|0]] direkter Sonnenbestrahlung [[ausgesetzt|1]] werden. Zwischen 11 und 15 Uhr (Sommerzeit) sollten sie sich [[nach Möglichkeit|2]] nur im Schatten aufhalten. Schützen Sie das Kind zudem stets mit den «3 H» (Hut, Hemd, Hose). Sonnenschutzcreme kann die empfindliche Babyhaut [[reizen|3]] und Allergien [[auslösen|4]]. Verwenden Sie deshalb nur ein Produkt auf Mikropigment-Basis. Dieses dringt nicht in die Haut ein, sondern [[hinterlässt|5]] einen sichtbaren, schützenden Film auf der Haut. [[Lassen Sie sich|6]] von der Mütterberaterin, der Kinderärztin, dem Kinderarzt [[beraten|6]], was für Kleinkinder besonders gut geeignet ist.",
+    "en": "Small children under one year should therefore not be [[exposed|1]] to [[any|0]] direct sunlight [[at all|0]]. Between 11 a.m. and 3 p.m. (summer time) they should, [[if possible|2]], stay only in the shade. Also protect your child at all times with the “three Hs” (Hut, Hemd, Hose: hat, shirt, trousers). Sunscreen can [[irritate|3]] a baby's delicate skin and [[trigger|4]] allergies. For this reason, use only a product based on micropigments. This does not penetrate the skin but [[leaves|5]] a visible, protective film on it. Ask your mothers' and babies' adviser or paediatrician for [[advice|6]] on what is particularly suitable for small children.",
+    "hl": [
+     {
+      "p": "keinerlei",
+      "m": "no … at all, not any",
+      "n": "Stronger than kein, and it never changes its ending: keinerlei Interesse."
+     },
+     {
+      "p": "einer Sache ausgesetzt sein",
+      "m": "to be exposed to something",
+      "n": "Dative: direkter Sonnenbestrahlung. aussetzen also = to abandon (a pet) or to skip a turn in a game."
+     },
+     {
+      "p": "nach Möglichkeit",
+      "m": "if possible",
+      "n": "= wenn möglich, wherever it can be done."
+     },
+     {
+      "p": "reizen",
+      "m": "to irritate; to appeal to",
+      "n": "Skin, nerves or animals – but Das reizt mich = that tempts me."
+     },
+     {
+      "p": "auslösen",
+      "m": "to trigger, to set off",
+      "n": "An alarm, a reaction, a debate. der Auslöser = trigger, and a camera's shutter button."
+     },
+     {
+      "p": "hinterlassen",
+      "m": "to leave behind",
+      "n": "Not separable: hinterlässt, hinterliess, hinterlassen. Bitte hinterlassen Sie eine Nachricht."
+     },
+     {
+      "p": "sich beraten lassen (von)",
+      "m": "to get advice (from)",
+      "n": "sich … lassen + infinitive = to have something done: sich die Haare schneiden lassen."
+     }
+    ]
+   },
+   {
+    "k": "p",
+    "de": "Vergessen Sie auch nicht, Ihr Kind vor starker [[Sonneneinstrahlung|0]] und Hitze zu schützen, wenn Sie mit dem Auto [[unterwegs|1]] sind.",
+    "en": "Don't forget, either, to protect your child from strong [[sunlight|0]] and heat when you are [[out and about|1]] by car.",
+    "hl": [
+     {
+      "p": "die Sonneneinstrahlung",
+      "m": "sunlight, solar radiation",
+      "n": "einstrahlen = to shine in. The letter also uses Sonnenbestrahlung = exposure to the sun. vor + dative after schützen."
+     },
+     {
+      "p": "unterwegs sein",
+      "m": "to be on the way, out and about",
+      "n": "Ich bin schon unterwegs! = I'm on my way!"
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Illustration: Hut, Hemd, Hose!",
+    "en": "Illustration: Hat, shirt, trousers!",
+    "hl": []
+   },
+   {
+    "k": "h",
+    "de": "Hund und Katze sind kein Spielzeug",
+    "en": "Dogs and cats are not toys",
+    "hl": []
+   },
+   {
+    "k": "p",
+    "de": "Im Zusammenleben mit Tieren können Kinder sehr viel Wertvolles erleben. [[Voraussetzung|0]] dafür ist jedoch, dass Eltern ihnen einen respektvollen Umgang mit dem Tier [[vorleben|1]]. So wie die Grenzen für den Hund oder die Katze klar [[abgesteckt|2]] sein sollten, müssen sie es auch für Kinder sein. Ganz zentral dabei ist, dass Tiere kein Spielzeug und auch kein Forschungsobjekt sind. Daher sollte es verboten sein, einen Hund oder eine Katze körperlich [[in Bedrängnis zu bringen|3]]: bekrabbeln, aufsteigen, darauf liegen, anblasen, [[kneifen|4]], an Ohren oder Schwanz ziehen, treten oder schlagen sind tabu! Auch das Tier beim [[Fressen|5]] oder Schlafen zu stören, sollte [[unterbunden|6]] werden. Umgekehrt sollte Kinderspielzeug für Ihr Haustier tabu sein, und Sie sollten sofort [[einschreiten|7]], wenn Ihr Hund Ihr Kind anknurrt.",
+    "en": "Children can have many very valuable experiences living with animals. The [[precondition|0]] for this, however, is that parents [[set them an example|1]] of treating the animal with respect. Just as the limits for the dog or cat should be clearly [[marked out|2]], they must be for children too. The central point here is that animals are not toys, and not objects of research either. That is why it should be forbidden to [[put|3]] a dog or a cat [[under|3]] physical [[pressure|3]]: crawling on them, climbing on, lying on top of them, blowing at them, [[pinching|4]], pulling ears or tail, kicking or hitting are taboo! Disturbing the animal while it is [[eating|5]] or sleeping should also be [[stopped|6]]. In turn, children's toys should be taboo for your pet, and you should [[step in|7]] immediately if your dog growls at your child.",
+    "hl": [
+     {
+      "p": "die Voraussetzung (für)",
+      "m": "precondition, requirement",
+      "n": "unter der Voraussetzung, dass … = on condition that … Common in job adverts too."
+     },
+     {
+      "p": "jemandem etwas vorleben",
+      "m": "to set someone an example of something",
+      "n": "vor- = showing how: vormachen (demonstrate), vorlesen (read aloud), vorleben (show by living it)."
+     },
+     {
+      "p": "abstecken",
+      "m": "to mark out",
+      "n": "Literally with stakes or pins: ein Gelände abstecken. Figuratively: Grenzen, Ziele abstecken."
+     },
+     {
+      "p": "in Bedrängnis bringen",
+      "m": "to put in a difficult position",
+      "n": "die Bedrängnis = distress, a tight spot. körperlich makes it physical: crowding the animal."
+     },
+     {
+      "p": "kneifen",
+      "m": "to pinch",
+      "n": "kneift, kniff, gekniffen. Colloquially also 'to chicken out'."
+     },
+     {
+      "p": "fressen",
+      "m": "to eat (of animals)",
+      "n": "Animals fressen, people essen. Said of a person it is rude: to scoff, to guzzle."
+     },
+     {
+      "p": "unterbinden",
+      "m": "to put a stop to, to prevent",
+      "n": "Formal and not separable: unterbindet, unterband, unterbunden."
+     },
+     {
+      "p": "einschreiten",
+      "m": "to step in, to take action",
+      "n": "Perfect with sein. Similar to eingreifen at the start of the letter, but more official in tone."
+     }
+    ]
+   },
+   {
+    "k": "cap",
+    "de": "Illustration: Achtung!",
+    "en": "Illustration: Watch out!",
+    "hl": []
+   }
+  ]
  }
 ]
