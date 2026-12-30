@@ -19,7 +19,8 @@ Also hosted as a Claude artifact: https://claude.ai/artifact/6nnwZwGs3fuvahw13i9
 
 1. On a new branch, add the document to `docs.json`. The app sorts by `added`, so its place in the
    file does not matter. The fields are described under [Document format](#document-format).
-2. Run the check and fix every error. Look at the warnings too: they are guesses, such as two
+2. Give the new explanations their ids with `python3 check_docs.py --add-ids`. Then run the check and
+   fix every error. Look at the warnings too: they are guesses, such as two
    explanations that seem swapped, and do not fail the check.
 
    ```
@@ -36,9 +37,9 @@ Also hosted as a Claude artifact: https://claude.ai/artifact/6nnwZwGs3fuvahw13i9
      version from `main` (and `index.html`, if the app changed too).
 6. Open the new text in both places to confirm that it is there.
 
-When editing a text that is already published, do not insert, remove or reorder paragraphs or
-explanations, and do not change its `id`. Stars are saved in the reader's browser by document `id`,
-paragraph position and explanation position, so they would move to other phrases or disappear.
+A text that is already published can be edited freely, as long as the `id` of the document and the
+`id` of each explanation stay the same. Stars and practice progress are saved under these two ids, so
+they follow a phrase when it moves. Run `--add-ids` again after adding explanations.
 
 ## Document format
 
@@ -62,9 +63,20 @@ Each paragraph has a style `k`: `p` text, `h` heading, `li` list item, `meta` da
 
 Each paragraph has `de` and `en` text. Highlighted phrases are wrapped in `[[...]]`, in the
 same order in both languages, and explained in the paragraph's `hl` list
-(`p` phrase, `m` meaning, `n` note). A phrase split across a sentence can be paired with an
+(`id`, `p` phrase, `m` meaning, `n` note). The `id` is unique within the document and never changes.
+It looks like a position (`2-0`) because it starts out as one, but it is only a name. A phrase split across a sentence can be paired with an
 explicit index: `[[für|4]] … [[gewinnen konnte|4]]`. The index is the position in `hl`, counted
 from 0. Use it as well when the English word order differs from the German.
+
+## Stars and practice
+
+- Practice shows the phrases due today, up to 20 in a round, starred ones only if there are any. A
+  known phrase comes back after 1, 3, 7, 14, 30 and then 60 days. A missed one comes back in the same
+  round and the next day.
+- On GitHub Pages, stars and progress stay in the browser. "Move stars and progress to another
+  device" on the Phrases page carries them over with a code.
+- In the Claude artifact they also sync between devices, through storage private to each reader. This
+  needs the artifact to declare the `db` and `user` capabilities. Without them it works like Pages.
 
 ## Run locally
 
