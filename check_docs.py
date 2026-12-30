@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Check docs.json for mistakes the reader would show without complaint.
 
-Usage: python3 check_docs.py [file]     (default: docs.json next to this script)
+Usage: python3 check_docs.py [--add-ids] [file]     (default: docs.json next to this script)
+
+--add-ids first gives every explanation without an id a free one and saves the file.
 
 Errors make the check fail (exit code 1). Warnings are guesses worth a look and do not.
 """
@@ -97,6 +99,40 @@ def check_paragraph(p, where, errors, warnings):
         warnings.append(f"{where}: German and English differ a lot in length, is it the same paragraph?")
 
 
+def check_phrase_ids(doc, name, errors):
+    """Stars and practice progress are saved under these ids."""
+    seen = set()
+    for i, p in enumerate(doc["paras"]):
+        hl = p.get("hl", []) if isinstance(p, dict) else []
+        for n, h in enumerate(hl if isinstance(hl, list) else []):
+            if not isinstance(h, dict):
+                continue
+            where, pid = f"{name}, paragraph {i}: explanation {n}", h.get("id")
+            if not filled(pid):
+                errors.append(f"{where} has no id, run: python3 check_docs.py --add-ids")
+            elif not re.fullmatch(r"[a-z0-9-]+", pid):
+                errors.append(f"{where}: id may only contain a-z, 0-9 and -")
+            elif pid in seen:
+                errors.append(f"{where}: id {pid!r} is used twice in this document")
+            seen.add(pid if isinstance(pid, str) else None)
+
+
+def add_ids(docs):
+    """Give explanations without an id one from their current position. Existing ids stay."""
+    for d in docs:
+        hls = [p.get("hl", []) for p in d["paras"]]
+        used = {h["id"] for hl in hls for h in hl if "id" in h}
+        for i, hl in enumerate(hls):
+            for n, h in enumerate(hl):
+                if "id" in h:
+                    continue
+                pid, extra = f"{i}-{n}", 2
+                while pid in used:
+                    pid, extra = f"{i}-{n}-{extra}", extra + 1
+                used.add(pid)
+                hl[n] = {"id": pid, **h}
+
+
 def check(docs):
     errors, warnings = [], []
     if not isinstance(docs, list) or not docs:
@@ -134,15 +170,21 @@ def check(docs):
             continue
         for i, p in enumerate(d["paras"]):
             check_paragraph(p, f"{name}, paragraph {i}", errors, warnings)
+        check_phrase_ids(d, name, errors)
     return errors, warnings
 
 
 def main():
     default = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs.json")
-    path = sys.argv[1] if len(sys.argv) > 1 else default
+    args = [a for a in sys.argv[1:] if a != "--add-ids"]
+    path = args[0] if args else default
     try:
         with open(path, encoding="utf-8") as f:
             docs = json.load(f)
+        if "--add-ids" in sys.argv:
+            add_ids(docs)
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(json.dumps(docs, ensure_ascii=False, indent=1) + "\n")
     except (OSError, ValueError) as e:
         errors, warnings = [f"cannot read {path}: {e}"], []
     else:

@@ -4,7 +4,7 @@ import json
 import pathlib
 import unittest
 
-from check_docs import check
+from check_docs import add_ids, check
 
 DOCS = json.loads((pathlib.Path(__file__).parent / "docs.json").read_text(encoding="utf-8"))
 
@@ -63,6 +63,20 @@ class CheckDocs(unittest.TestCase):
     def test_duplicate_id(self):
         self.docs.append(copy.deepcopy(self.docs[0]))
         self.assert_error("used twice")
+
+    def test_missing_phrase_id(self):
+        del self.p["hl"][0]["id"]
+        self.assert_error("has no id")
+
+    def test_duplicate_phrase_id(self):
+        self.p["hl"][0]["id"] = self.p["hl"][1]["id"]
+        self.assert_error("used twice in this document")
+
+    def test_add_ids_keeps_existing_ones(self):
+        before = [h["id"] for h in self.p["hl"]]
+        self.p["hl"].insert(0, {"p": "neu", "m": "new", "n": "note"})  # its position's id is taken
+        add_ids(self.docs)
+        self.assertEqual([h["id"] for h in self.p["hl"]], ["2-0-2"] + before)
 
     def test_bad_date(self):
         self.docs[0]["added"] = "30.12.2026"
